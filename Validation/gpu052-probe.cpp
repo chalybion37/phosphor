@@ -1,0 +1,3 @@
+#include "project/Source/GpuDevice.h"
+#include <cstdio>
+int main(){gpudevice::Device d;if(!d.initialise()){std::printf("ERROR: %s\n",d.error.c_str());return 1;}std::printf("Renderer: %s\n",d.renderer.c_str());gpudevice::Device::Target t;if(!d.target(t,17,13,true)){std::printf("ERROR: %s\n",d.error.c_str());return 2;}d.bind(t);d.glClearColor(.25f,.5f,.75f,1);d.glClear(GL_COLOR_BUFFER_BIT);float p[4]{};d.glReadPixels(0,0,1,1,GL_RGBA,GL_FLOAT,p);std::printf("RGBA16F: %.4f %.4f %.4f %.4f GL error %x\n",p[0],p[1],p[2],p[3],d.glGetError());bool pass=p[0]==.25f&&p[1]==.5f&&p[2]==.75f&&p[3]==1;d.destroy(t);return pass?0:3;}

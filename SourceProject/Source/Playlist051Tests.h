@@ -1,0 +1,20 @@
+#pragma once
+#ifdef PHOSPHOR_TEST
+bool playlist051SmokeTest(){using namespace check035;
+ Processor p;p.set("playlistBars",2);p.set("playlistViewBars",2);p.set("projectGridLock",0);playlist::setSeconds(p,0);playlist::setFitView(p,false);
+ DepthEditor editor(p);editor.engine.stopThread(-1);editor.setSize(1116,774);editor.page=5;editor.rebuild();auto&view=*editor.playlistView;
+ auto button=[&](const String&id){for(auto*c:view.getChildren())if(c->getComponentID()==id){yes(c->isVisible(),"051 zoom button hidden");yes(view.getLocalBounds().contains(c->getBounds()),"051 zoom button clipped");yes(view.getComponentAt(c->getBounds().getCentre())==c,"051 zoom button covered");auto*b=dynamic_cast<TextButton*>(c);yes(b!=nullptr,"051 expected button");b->onClick();return;}yes(false,"051 zoom button missing");};
+ ComboBox*choice=nullptr;ComboBox*lengthMode=nullptr;for(auto*c:view.getChildren()){if(c->getComponentID()=="playlistViewChoice")choice=dynamic_cast<ComboBox*>(c);if(c->getComponentID()=="playlistLengthMode")lengthMode=dynamic_cast<ComboBox*>(c);}yes(choice&&lengthMode,"051 playlist selectors missing");
+ auto pump=[](){MessageManager::getInstance()->runDispatchLoopUntil(20);};double total=playlist::length(p);near(total,64,"051 16-bar fixture");near(view.visibleBeats(),64,"051 initial range");auto clip=view.addClip(0,8,8);auto before=p.mediaSnapshot().getChildWithName("PLAYLIST").createCopy();
+ button("playlistZoomOut");near(view.visibleBeats(),128,"051 minus capped at 16 bars");view.refresh();near(view.visibleBeats(),128,"051 refresh reset minus");button("playlistZoomOut");near(view.visibleBeats(),256,"051 minus failed 64 bars");button("playlistZoomIn");near(view.visibleBeats(),128,"051 plus failed 32 bars");button("playlistZoomIn");button("playlistZoomIn");near(view.visibleBeats(),32,"051 plus failed 8 bars");
+ // Mimic a timer refresh between the UI selection and JUCE's async onChange.
+ for(auto pair:{std::pair<int,double>{6,256},{3,32},{4,64},{5,128}}){choice->setSelectedId(pair.first,sendNotificationAsync);view.refresh();pump();view.refresh();near(view.visibleBeats(),pair.second,"051 selector reset before async callback");}
+ near(playlist::length(p),total,"051 zoom changed project length");yes(before.isEquivalentTo(p.mediaSnapshot().getChildWithName("PLAYLIST")),"051 zoom changed clips");
+ button("playlistZoomFit");near(view.visibleBeats(),total,"051 Fit changed duration or failed");for(int i=0;i<10;++i)button("playlistZoomIn");near(view.visibleBeats(),1,"051 minimum zoom inconsistent");
+ lengthMode->setSelectedId(2,sendNotificationAsync);view.refresh();pump();yes(p.playlistSeconds.load()>0,"051 length selector reset before async callback");playlist::setSeconds(p,3600);view.fitTimeline();double hour=playlist::length(p);button("playlistZoomIn");near(view.visibleBeats(),hour/2,"051 one-hour zoom failed");button("playlistZoomFit");near(view.visibleBeats(),hour,"051 one-hour fit failed");
+ suiteui::AutomationEditor curves(p,[]{});curves.setSize(900,420);ComboBox*zoom=nullptr;for(auto*c:curves.getChildren())if(c->getComponentID()=="automationZoom")zoom=dynamic_cast<ComboBox*>(c);yes(zoom,"051 curve zoom missing");playlist::setSeconds(p,0);p.set("playlistBars",2);for(auto pair:{std::pair<int,double>{3,32},{5,128},{6,256}}){zoom->setSelectedId(pair.first,sendNotificationSync);near(curves.plot.span,pair.second,"051 automation zoom capped at arrangement length");}zoom->setSelectedId(1,sendNotificationSync);near(curves.plot.span,64,"051 curve Fit failed");
+ for(auto size:{Point<int>{900,648},Point<int>{1116,774}}){editor.setSize(size.x,size.y);editor.resized();button("playlistZoomOut");button("playlistZoomIn");}
+ view.fitTimeline();button("playlistZoomOut");save(editor.createComponentSnapshot(editor.getLocalBounds()),"Phosphor-051-Playlist-Zoom.png");
+ std::puts("PASS: actual hit-tested +/-/Fit actions at laptop/default sizes, 16->32->64 and 16->8 bar views, async preset and duration selection surviving refresh, unchanged clips/duration, one-hour views, sub-bar zoom and 32/64-bar automation zoom.");return true;
+}
+#endif

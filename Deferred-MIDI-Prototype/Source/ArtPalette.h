@@ -1,0 +1,11 @@
+#pragma once
+#include "SacredGeometry.h"
+namespace artpalette {
+inline constexpr const char* defaults[]={"#85ead6","#bb9bff","#ffbb72","#78c9ff","#ff7ba8"};
+inline juce::Colour color(juce::ValueTree n,int i){auto s=n.getProperty("paletteColor"+juce::String(i),defaults[std::clamp(i,0,4)]).toString().trim().trimCharactersAtStart("#");if(s.length()!=6)return juce::Colour(0xff85ead6);return juce::Colour(0xff000000u|unsigned(s.getHexValue32()));}
+inline std::array<float,3> rgb(juce::Colour c){return {c.getFloatRed(),c.getFloatGreen(),c.getFloatBlue()};}
+inline std::array<float,3> sample(juce::ValueTree n,float position){int count=juce::jlimit(3,5,int(n.getProperty("paletteCount",5)));position=std::fmod(std::max(0.f,position),float(count));int a=int(position),b=(a+1)%count;auto x=rgb(color(n,a)),y=rgb(color(n,b));float f=position-a;for(int i=0;i<3;++i)x[i]=x[i]*(1-f)+y[i]*f;return x;}
+inline void apply(sacred::Segment&s,juce::ValueTree n){if(!bool(n.getProperty("paletteEnabled",false)))return;int mode=int(n.getProperty("paletteMode",0)),count=juce::jlimit(3,5,int(n.getProperty("paletteCount",5)));float angle=std::atan2((s.x1+s.x2)*.5f,(s.y1+s.y2)*.5f)/juce::MathConstants<float>::twoPi;if(angle<0)angle+=1;int slot=s.ring<0?int(n.getProperty("centerColor",0)):int(n.getProperty("paletteSlot"+juce::String(s.ring),s.ring%count));float pos=mode==1?float(int(angle*juce::jlimit(1,64,int(n.getProperty("sections"+juce::String(std::max(0,s.ring)),12))))%count):mode==2?angle*count:float(slot%count);auto c=sample(n,pos);s.inkR=c[0];s.inkG=c[1];s.inkB=c[2];}
+template<class State>inline void configureDepth(State&s,juce::ValueTree n){if(bool(n.getProperty("paletteEnabled",false))||bool(n.getProperty("depthPalette",false)))s.paletteSpread=1;s.depthPaletteCount=bool(n.getProperty("depthPalette",false))?juce::jlimit(3,5,int(n.getProperty("paletteCount",5))):0;s.depthPaletteMode=int(n.getProperty("depthPaletteMode",0));for(int i=0;i<5;++i)s.depthPalette[i]=rgb(color(n,i));}
+inline double ringBars(juce::ValueTree n,int r,double bars){if(n.hasProperty("ringEvalBars"+juce::String(r)))return double(n.getProperty("ringEvalBars"+juce::String(r)));return bool(n.getProperty("ringHold"+juce::String(r),false))?double(n.getProperty("ringHoldBars"+juce::String(r),bars)):bars-double(n.getProperty("ringPausedBars"+juce::String(r),0.));}
+}

@@ -1,0 +1,5 @@
+Source: https://github.com/lieff/minih264
+Commit: 207dee34b6996cc51570ca3b92f2f98c76176749
+Original header SHA256: 04c9d720101945c2949224892a0fabee17e150c470f262936192e792d7d2fdf5
+Local changes: level table and explicit level/fps controls; BT.709 limited range and fixed-rate VUI.
+Additional local changes: split Exp-Golomb codewords longer than 32 bits (8K parallel slice offsets); handle zero/full-word bit writes without undefined shifts.

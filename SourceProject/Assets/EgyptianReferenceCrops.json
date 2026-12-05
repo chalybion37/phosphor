@@ -1,0 +1,2949 @@
+{
+  "source_sha256": "fba21e85ab492933bfc353e03cd30ad0bdbf59db64a10d8c906a67c266fb6465",
+  "grid": [
+    14,
+    14
+  ],
+  "symbols": [
+    {
+      "catalog_id": 523,
+      "name": "Egyptian ref 01-01",
+      "source_box": [
+        0,
+        0,
+        57,
+        57
+      ],
+      "crop": "egyptian-01-01.png",
+      "width": 46,
+      "height": 42,
+      "ink_segments": 194,
+      "outline_segments": 264
+    },
+    {
+      "catalog_id": 524,
+      "name": "Egyptian ref 01-02",
+      "source_box": [
+        57,
+        0,
+        114,
+        57
+      ],
+      "crop": "egyptian-01-02.png",
+      "width": 27,
+      "height": 49,
+      "ink_segments": 235,
+      "outline_segments": 222
+    },
+    {
+      "catalog_id": 525,
+      "name": "Egyptian ref 01-03",
+      "source_box": [
+        114,
+        0,
+        171,
+        57
+      ],
+      "crop": "egyptian-01-03.png",
+      "width": 52,
+      "height": 48,
+      "ink_segments": 442,
+      "outline_segments": 510
+    },
+    {
+      "catalog_id": 526,
+      "name": "Egyptian ref 01-04",
+      "source_box": [
+        171,
+        0,
+        229,
+        57
+      ],
+      "crop": "egyptian-01-04.png",
+      "width": 52,
+      "height": 43,
+      "ink_segments": 239,
+      "outline_segments": 488
+    },
+    {
+      "catalog_id": 527,
+      "name": "Egyptian ref 01-05",
+      "source_box": [
+        229,
+        0,
+        286,
+        57
+      ],
+      "crop": "egyptian-01-05.png",
+      "width": 52,
+      "height": 46,
+      "ink_segments": 241,
+      "outline_segments": 504
+    },
+    {
+      "catalog_id": 528,
+      "name": "Egyptian ref 01-06",
+      "source_box": [
+        286,
+        0,
+        343,
+        57
+      ],
+      "crop": "egyptian-01-06.png",
+      "width": 49,
+      "height": 45,
+      "ink_segments": 245,
+      "outline_segments": 458
+    },
+    {
+      "catalog_id": 529,
+      "name": "Egyptian ref 01-07",
+      "source_box": [
+        343,
+        0,
+        400,
+        57
+      ],
+      "crop": "egyptian-01-07.png",
+      "width": 42,
+      "height": 43,
+      "ink_segments": 385,
+      "outline_segments": 566
+    },
+    {
+      "catalog_id": 530,
+      "name": "Egyptian ref 01-08",
+      "source_box": [
+        400,
+        0,
+        457,
+        57
+      ],
+      "crop": "egyptian-01-08.png",
+      "width": 56,
+      "height": 40,
+      "ink_segments": 353,
+      "outline_segments": 382
+    },
+    {
+      "catalog_id": 531,
+      "name": "Egyptian ref 01-09",
+      "source_box": [
+        457,
+        0,
+        514,
+        57
+      ],
+      "crop": "egyptian-01-09.png",
+      "width": 40,
+      "height": 52,
+      "ink_segments": 359,
+      "outline_segments": 518
+    },
+    {
+      "catalog_id": 532,
+      "name": "Egyptian ref 01-10",
+      "source_box": [
+        514,
+        0,
+        571,
+        57
+      ],
+      "crop": "egyptian-01-10.png",
+      "width": 52,
+      "height": 46,
+      "ink_segments": 254,
+      "outline_segments": 400
+    },
+    {
+      "catalog_id": 533,
+      "name": "Egyptian ref 01-11",
+      "source_box": [
+        571,
+        0,
+        629,
+        57
+      ],
+      "crop": "egyptian-01-11.png",
+      "width": 54,
+      "height": 46,
+      "ink_segments": 361,
+      "outline_segments": 598
+    },
+    {
+      "catalog_id": 534,
+      "name": "Egyptian ref 01-12",
+      "source_box": [
+        629,
+        0,
+        686,
+        57
+      ],
+      "crop": "egyptian-01-12.png",
+      "width": 49,
+      "height": 48,
+      "ink_segments": 443,
+      "outline_segments": 550
+    },
+    {
+      "catalog_id": 535,
+      "name": "Egyptian ref 01-13",
+      "source_box": [
+        686,
+        0,
+        743,
+        57
+      ],
+      "crop": "egyptian-01-13.png",
+      "width": 52,
+      "height": 46,
+      "ink_segments": 165,
+      "outline_segments": 416
+    },
+    {
+      "catalog_id": 536,
+      "name": "Egyptian ref 01-14",
+      "source_box": [
+        743,
+        0,
+        800,
+        57
+      ],
+      "crop": "egyptian-01-14.png",
+      "width": 44,
+      "height": 50,
+      "ink_segments": 272,
+      "outline_segments": 438
+    },
+    {
+      "catalog_id": 537,
+      "name": "Egyptian ref 02-01",
+      "source_box": [
+        0,
+        57,
+        57,
+        114
+      ],
+      "crop": "egyptian-02-01.png",
+      "width": 53,
+      "height": 46,
+      "ink_segments": 472,
+      "outline_segments": 592
+    },
+    {
+      "catalog_id": 538,
+      "name": "Egyptian ref 02-02",
+      "source_box": [
+        57,
+        57,
+        114,
+        114
+      ],
+      "crop": "egyptian-02-02.png",
+      "width": 49,
+      "height": 49,
+      "ink_segments": 297,
+      "outline_segments": 568
+    },
+    {
+      "catalog_id": 539,
+      "name": "Egyptian ref 02-03",
+      "source_box": [
+        114,
+        57,
+        171,
+        114
+      ],
+      "crop": "egyptian-02-03.png",
+      "width": 49,
+      "height": 51,
+      "ink_segments": 364,
+      "outline_segments": 584
+    },
+    {
+      "catalog_id": 540,
+      "name": "Egyptian ref 02-04",
+      "source_box": [
+        171,
+        57,
+        229,
+        114
+      ],
+      "crop": "egyptian-02-04.png",
+      "width": 35,
+      "height": 51,
+      "ink_segments": 306,
+      "outline_segments": 456
+    },
+    {
+      "catalog_id": 541,
+      "name": "Egyptian ref 02-05",
+      "source_box": [
+        229,
+        57,
+        286,
+        114
+      ],
+      "crop": "egyptian-02-05.png",
+      "width": 42,
+      "height": 52,
+      "ink_segments": 443,
+      "outline_segments": 548
+    },
+    {
+      "catalog_id": 542,
+      "name": "Egyptian ref 02-06",
+      "source_box": [
+        286,
+        57,
+        343,
+        114
+      ],
+      "crop": "egyptian-02-06.png",
+      "width": 50,
+      "height": 50,
+      "ink_segments": 225,
+      "outline_segments": 398
+    },
+    {
+      "catalog_id": 543,
+      "name": "Egyptian ref 02-07",
+      "source_box": [
+        343,
+        57,
+        400,
+        114
+      ],
+      "crop": "egyptian-02-07.png",
+      "width": 36,
+      "height": 50,
+      "ink_segments": 409,
+      "outline_segments": 418
+    },
+    {
+      "catalog_id": 544,
+      "name": "Egyptian ref 02-08",
+      "source_box": [
+        400,
+        57,
+        457,
+        114
+      ],
+      "crop": "egyptian-02-08.png",
+      "width": 45,
+      "height": 51,
+      "ink_segments": 192,
+      "outline_segments": 270
+    },
+    {
+      "catalog_id": 545,
+      "name": "Egyptian ref 02-09",
+      "source_box": [
+        457,
+        57,
+        514,
+        114
+      ],
+      "crop": "egyptian-02-09.png",
+      "width": 49,
+      "height": 53,
+      "ink_segments": 182,
+      "outline_segments": 312
+    },
+    {
+      "catalog_id": 546,
+      "name": "Egyptian ref 02-10",
+      "source_box": [
+        514,
+        57,
+        571,
+        114
+      ],
+      "crop": "egyptian-02-10.png",
+      "width": 50,
+      "height": 49,
+      "ink_segments": 403,
+      "outline_segments": 566
+    },
+    {
+      "catalog_id": 547,
+      "name": "Egyptian ref 02-11",
+      "source_box": [
+        571,
+        57,
+        629,
+        114
+      ],
+      "crop": "egyptian-02-11.png",
+      "width": 50,
+      "height": 50,
+      "ink_segments": 337,
+      "outline_segments": 682
+    },
+    {
+      "catalog_id": 548,
+      "name": "Egyptian ref 02-12",
+      "source_box": [
+        629,
+        57,
+        686,
+        114
+      ],
+      "crop": "egyptian-02-12.png",
+      "width": 33,
+      "height": 54,
+      "ink_segments": 207,
+      "outline_segments": 266
+    },
+    {
+      "catalog_id": 549,
+      "name": "Egyptian ref 02-13",
+      "source_box": [
+        686,
+        57,
+        743,
+        114
+      ],
+      "crop": "egyptian-02-13.png",
+      "width": 53,
+      "height": 50,
+      "ink_segments": 367,
+      "outline_segments": 442
+    },
+    {
+      "catalog_id": 550,
+      "name": "Egyptian ref 02-14",
+      "source_box": [
+        743,
+        57,
+        800,
+        114
+      ],
+      "crop": "egyptian-02-14.png",
+      "width": 50,
+      "height": 48,
+      "ink_segments": 178,
+      "outline_segments": 328
+    },
+    {
+      "catalog_id": 551,
+      "name": "Egyptian ref 03-01",
+      "source_box": [
+        0,
+        114,
+        57,
+        171
+      ],
+      "crop": "egyptian-03-01.png",
+      "width": 48,
+      "height": 36,
+      "ink_segments": 221,
+      "outline_segments": 410
+    },
+    {
+      "catalog_id": 552,
+      "name": "Egyptian ref 03-02",
+      "source_box": [
+        57,
+        114,
+        114,
+        171
+      ],
+      "crop": "egyptian-03-02.png",
+      "width": 49,
+      "height": 46,
+      "ink_segments": 288,
+      "outline_segments": 476
+    },
+    {
+      "catalog_id": 553,
+      "name": "Egyptian ref 03-03",
+      "source_box": [
+        114,
+        114,
+        171,
+        171
+      ],
+      "crop": "egyptian-03-03.png",
+      "width": 46,
+      "height": 47,
+      "ink_segments": 191,
+      "outline_segments": 308
+    },
+    {
+      "catalog_id": 554,
+      "name": "Egyptian ref 03-04",
+      "source_box": [
+        171,
+        114,
+        229,
+        171
+      ],
+      "crop": "egyptian-03-04.png",
+      "width": 43,
+      "height": 52,
+      "ink_segments": 252,
+      "outline_segments": 404
+    },
+    {
+      "catalog_id": 555,
+      "name": "Egyptian ref 03-05",
+      "source_box": [
+        229,
+        114,
+        286,
+        171
+      ],
+      "crop": "egyptian-03-05.png",
+      "width": 55,
+      "height": 50,
+      "ink_segments": 364,
+      "outline_segments": 396
+    },
+    {
+      "catalog_id": 556,
+      "name": "Egyptian ref 03-06",
+      "source_box": [
+        286,
+        114,
+        343,
+        171
+      ],
+      "crop": "egyptian-03-06.png",
+      "width": 48,
+      "height": 54,
+      "ink_segments": 376,
+      "outline_segments": 550
+    },
+    {
+      "catalog_id": 557,
+      "name": "Egyptian ref 03-07",
+      "source_box": [
+        343,
+        114,
+        400,
+        171
+      ],
+      "crop": "egyptian-03-07.png",
+      "width": 54,
+      "height": 43,
+      "ink_segments": 324,
+      "outline_segments": 504
+    },
+    {
+      "catalog_id": 558,
+      "name": "Egyptian ref 03-08",
+      "source_box": [
+        400,
+        114,
+        457,
+        171
+      ],
+      "crop": "egyptian-03-08.png",
+      "width": 57,
+      "height": 44,
+      "ink_segments": 371,
+      "outline_segments": 590
+    },
+    {
+      "catalog_id": 659,
+      "name": "Egyptian ref 03-09",
+      "source_box": [
+        457,
+        114,
+        514,
+        171
+      ],
+      "crop": "egyptian-03-09.png",
+      "width": 43,
+      "height": 50,
+      "ink_segments": 336,
+      "outline_segments": 418
+    },
+    {
+      "catalog_id": 660,
+      "name": "Egyptian ref 03-10",
+      "source_box": [
+        514,
+        114,
+        571,
+        171
+      ],
+      "crop": "egyptian-03-10.png",
+      "width": 50,
+      "height": 38,
+      "ink_segments": 308,
+      "outline_segments": 436
+    },
+    {
+      "catalog_id": 661,
+      "name": "Egyptian ref 03-11",
+      "source_box": [
+        571,
+        114,
+        629,
+        171
+      ],
+      "crop": "egyptian-03-11.png",
+      "width": 51,
+      "height": 50,
+      "ink_segments": 250,
+      "outline_segments": 456
+    },
+    {
+      "catalog_id": 662,
+      "name": "Egyptian ref 03-12",
+      "source_box": [
+        629,
+        114,
+        686,
+        171
+      ],
+      "crop": "egyptian-03-12.png",
+      "width": 53,
+      "height": 32,
+      "ink_segments": 198,
+      "outline_segments": 302
+    },
+    {
+      "catalog_id": 663,
+      "name": "Egyptian ref 03-13",
+      "source_box": [
+        686,
+        114,
+        743,
+        171
+      ],
+      "crop": "egyptian-03-13.png",
+      "width": 41,
+      "height": 53,
+      "ink_segments": 262,
+      "outline_segments": 446
+    },
+    {
+      "catalog_id": 664,
+      "name": "Egyptian ref 03-14",
+      "source_box": [
+        743,
+        114,
+        800,
+        171
+      ],
+      "crop": "egyptian-03-14.png",
+      "width": 54,
+      "height": 37,
+      "ink_segments": 234,
+      "outline_segments": 530
+    },
+    {
+      "catalog_id": 665,
+      "name": "Egyptian ref 04-01",
+      "source_box": [
+        0,
+        171,
+        57,
+        229
+      ],
+      "crop": "egyptian-04-01.png",
+      "width": 39,
+      "height": 50,
+      "ink_segments": 230,
+      "outline_segments": 346
+    },
+    {
+      "catalog_id": 666,
+      "name": "Egyptian ref 04-02",
+      "source_box": [
+        57,
+        171,
+        114,
+        229
+      ],
+      "crop": "egyptian-04-02.png",
+      "width": 51,
+      "height": 46,
+      "ink_segments": 321,
+      "outline_segments": 476
+    },
+    {
+      "catalog_id": 667,
+      "name": "Egyptian ref 04-03",
+      "source_box": [
+        114,
+        171,
+        171,
+        229
+      ],
+      "crop": "egyptian-04-03.png",
+      "width": 41,
+      "height": 48,
+      "ink_segments": 168,
+      "outline_segments": 252
+    },
+    {
+      "catalog_id": 668,
+      "name": "Egyptian ref 04-04",
+      "source_box": [
+        171,
+        171,
+        229,
+        229
+      ],
+      "crop": "egyptian-04-04.png",
+      "width": 54,
+      "height": 51,
+      "ink_segments": 132,
+      "outline_segments": 212
+    },
+    {
+      "catalog_id": 669,
+      "name": "Egyptian ref 04-05",
+      "source_box": [
+        229,
+        171,
+        286,
+        229
+      ],
+      "crop": "egyptian-04-05.png",
+      "width": 51,
+      "height": 49,
+      "ink_segments": 331,
+      "outline_segments": 490
+    },
+    {
+      "catalog_id": 670,
+      "name": "Egyptian ref 04-06",
+      "source_box": [
+        286,
+        171,
+        343,
+        229
+      ],
+      "crop": "egyptian-04-06.png",
+      "width": 52,
+      "height": 36,
+      "ink_segments": 464,
+      "outline_segments": 474
+    },
+    {
+      "catalog_id": 671,
+      "name": "Egyptian ref 04-07",
+      "source_box": [
+        343,
+        171,
+        400,
+        229
+      ],
+      "crop": "egyptian-04-07.png",
+      "width": 53,
+      "height": 48,
+      "ink_segments": 379,
+      "outline_segments": 666
+    },
+    {
+      "catalog_id": 672,
+      "name": "Egyptian ref 04-08",
+      "source_box": [
+        400,
+        171,
+        457,
+        229
+      ],
+      "crop": "egyptian-04-08.png",
+      "width": 40,
+      "height": 49,
+      "ink_segments": 176,
+      "outline_segments": 248
+    },
+    {
+      "catalog_id": 673,
+      "name": "Egyptian ref 04-09",
+      "source_box": [
+        457,
+        171,
+        514,
+        229
+      ],
+      "crop": "egyptian-04-09.png",
+      "width": 44,
+      "height": 47,
+      "ink_segments": 303,
+      "outline_segments": 354
+    },
+    {
+      "catalog_id": 674,
+      "name": "Egyptian ref 04-10",
+      "source_box": [
+        514,
+        171,
+        571,
+        229
+      ],
+      "crop": "egyptian-04-10.png",
+      "width": 51,
+      "height": 49,
+      "ink_segments": 322,
+      "outline_segments": 398
+    },
+    {
+      "catalog_id": 675,
+      "name": "Egyptian ref 04-11",
+      "source_box": [
+        571,
+        171,
+        629,
+        229
+      ],
+      "crop": "egyptian-04-11.png",
+      "width": 40,
+      "height": 51,
+      "ink_segments": 325,
+      "outline_segments": 520
+    },
+    {
+      "catalog_id": 676,
+      "name": "Egyptian ref 04-12",
+      "source_box": [
+        629,
+        171,
+        686,
+        229
+      ],
+      "crop": "egyptian-04-12.png",
+      "width": 46,
+      "height": 44,
+      "ink_segments": 356,
+      "outline_segments": 520
+    },
+    {
+      "catalog_id": 677,
+      "name": "Egyptian ref 04-13",
+      "source_box": [
+        686,
+        171,
+        743,
+        229
+      ],
+      "crop": "egyptian-04-13.png",
+      "width": 35,
+      "height": 49,
+      "ink_segments": 290,
+      "outline_segments": 326
+    },
+    {
+      "catalog_id": 678,
+      "name": "Egyptian ref 04-14",
+      "source_box": [
+        743,
+        171,
+        800,
+        229
+      ],
+      "crop": "egyptian-04-14.png",
+      "width": 55,
+      "height": 44,
+      "ink_segments": 451,
+      "outline_segments": 600
+    },
+    {
+      "catalog_id": 679,
+      "name": "Egyptian ref 05-01",
+      "source_box": [
+        0,
+        229,
+        57,
+        286
+      ],
+      "crop": "egyptian-05-01.png",
+      "width": 52,
+      "height": 48,
+      "ink_segments": 299,
+      "outline_segments": 552
+    },
+    {
+      "catalog_id": 680,
+      "name": "Egyptian ref 05-02",
+      "source_box": [
+        57,
+        229,
+        114,
+        286
+      ],
+      "crop": "egyptian-05-02.png",
+      "width": 49,
+      "height": 52,
+      "ink_segments": 210,
+      "outline_segments": 352
+    },
+    {
+      "catalog_id": 681,
+      "name": "Egyptian ref 05-03",
+      "source_box": [
+        114,
+        229,
+        171,
+        286
+      ],
+      "crop": "egyptian-05-03.png",
+      "width": 29,
+      "height": 51,
+      "ink_segments": 442,
+      "outline_segments": 336
+    },
+    {
+      "catalog_id": 682,
+      "name": "Egyptian ref 05-04",
+      "source_box": [
+        171,
+        229,
+        229,
+        286
+      ],
+      "crop": "egyptian-05-04.png",
+      "width": 53,
+      "height": 47,
+      "ink_segments": 391,
+      "outline_segments": 494
+    },
+    {
+      "catalog_id": 683,
+      "name": "Egyptian ref 05-05",
+      "source_box": [
+        229,
+        229,
+        286,
+        286
+      ],
+      "crop": "egyptian-05-05.png",
+      "width": 45,
+      "height": 56,
+      "ink_segments": 302,
+      "outline_segments": 340
+    },
+    {
+      "catalog_id": 684,
+      "name": "Egyptian ref 05-06",
+      "source_box": [
+        286,
+        229,
+        343,
+        286
+      ],
+      "crop": "egyptian-05-06.png",
+      "width": 28,
+      "height": 52,
+      "ink_segments": 205,
+      "outline_segments": 268
+    },
+    {
+      "catalog_id": 685,
+      "name": "Egyptian ref 05-07",
+      "source_box": [
+        343,
+        229,
+        400,
+        286
+      ],
+      "crop": "egyptian-05-07.png",
+      "width": 38,
+      "height": 47,
+      "ink_segments": 370,
+      "outline_segments": 526
+    },
+    {
+      "catalog_id": 686,
+      "name": "Egyptian ref 05-08",
+      "source_box": [
+        400,
+        229,
+        457,
+        286
+      ],
+      "crop": "egyptian-05-08.png",
+      "width": 49,
+      "height": 42,
+      "ink_segments": 147,
+      "outline_segments": 464
+    },
+    {
+      "catalog_id": 687,
+      "name": "Egyptian ref 05-09",
+      "source_box": [
+        457,
+        229,
+        514,
+        286
+      ],
+      "crop": "egyptian-05-09.png",
+      "width": 51,
+      "height": 32,
+      "ink_segments": 266,
+      "outline_segments": 478
+    },
+    {
+      "catalog_id": 688,
+      "name": "Egyptian ref 05-10",
+      "source_box": [
+        514,
+        229,
+        571,
+        286
+      ],
+      "crop": "egyptian-05-10.png",
+      "width": 55,
+      "height": 47,
+      "ink_segments": 216,
+      "outline_segments": 550
+    },
+    {
+      "catalog_id": 689,
+      "name": "Egyptian ref 05-11",
+      "source_box": [
+        571,
+        229,
+        629,
+        286
+      ],
+      "crop": "egyptian-05-11.png",
+      "width": 51,
+      "height": 48,
+      "ink_segments": 481,
+      "outline_segments": 706
+    },
+    {
+      "catalog_id": 690,
+      "name": "Egyptian ref 05-12",
+      "source_box": [
+        629,
+        229,
+        686,
+        286
+      ],
+      "crop": "egyptian-05-12.png",
+      "width": 41,
+      "height": 53,
+      "ink_segments": 345,
+      "outline_segments": 456
+    },
+    {
+      "catalog_id": 691,
+      "name": "Egyptian ref 05-13",
+      "source_box": [
+        686,
+        229,
+        743,
+        286
+      ],
+      "crop": "egyptian-05-13.png",
+      "width": 50,
+      "height": 40,
+      "ink_segments": 143,
+      "outline_segments": 576
+    },
+    {
+      "catalog_id": 692,
+      "name": "Egyptian ref 05-14",
+      "source_box": [
+        743,
+        229,
+        800,
+        286
+      ],
+      "crop": "egyptian-05-14.png",
+      "width": 49,
+      "height": 47,
+      "ink_segments": 203,
+      "outline_segments": 412
+    },
+    {
+      "catalog_id": 693,
+      "name": "Egyptian ref 06-01",
+      "source_box": [
+        0,
+        286,
+        57,
+        343
+      ],
+      "crop": "egyptian-06-01.png",
+      "width": 53,
+      "height": 44,
+      "ink_segments": 260,
+      "outline_segments": 394
+    },
+    {
+      "catalog_id": 694,
+      "name": "Egyptian ref 06-02",
+      "source_box": [
+        57,
+        286,
+        114,
+        343
+      ],
+      "crop": "egyptian-06-02.png",
+      "width": 35,
+      "height": 49,
+      "ink_segments": 230,
+      "outline_segments": 288
+    },
+    {
+      "catalog_id": 695,
+      "name": "Egyptian ref 06-03",
+      "source_box": [
+        114,
+        286,
+        171,
+        343
+      ],
+      "crop": "egyptian-06-03.png",
+      "width": 40,
+      "height": 48,
+      "ink_segments": 290,
+      "outline_segments": 406
+    },
+    {
+      "catalog_id": 696,
+      "name": "Egyptian ref 06-04",
+      "source_box": [
+        171,
+        286,
+        229,
+        343
+      ],
+      "crop": "egyptian-06-04.png",
+      "width": 48,
+      "height": 43,
+      "ink_segments": 210,
+      "outline_segments": 292
+    },
+    {
+      "catalog_id": 697,
+      "name": "Egyptian ref 06-05",
+      "source_box": [
+        229,
+        286,
+        286,
+        343
+      ],
+      "crop": "egyptian-06-05.png",
+      "width": 48,
+      "height": 48,
+      "ink_segments": 379,
+      "outline_segments": 658
+    },
+    {
+      "catalog_id": 698,
+      "name": "Egyptian ref 06-06",
+      "source_box": [
+        286,
+        286,
+        343,
+        343
+      ],
+      "crop": "egyptian-06-06.png",
+      "width": 23,
+      "height": 49,
+      "ink_segments": 140,
+      "outline_segments": 172
+    },
+    {
+      "catalog_id": 699,
+      "name": "Egyptian ref 06-07",
+      "source_box": [
+        343,
+        286,
+        400,
+        343
+      ],
+      "crop": "egyptian-06-07.png",
+      "width": 52,
+      "height": 47,
+      "ink_segments": 399,
+      "outline_segments": 368
+    },
+    {
+      "catalog_id": 700,
+      "name": "Egyptian ref 06-08",
+      "source_box": [
+        400,
+        286,
+        457,
+        343
+      ],
+      "crop": "egyptian-06-08.png",
+      "width": 46,
+      "height": 48,
+      "ink_segments": 284,
+      "outline_segments": 438
+    },
+    {
+      "catalog_id": 701,
+      "name": "Egyptian ref 06-09",
+      "source_box": [
+        457,
+        286,
+        514,
+        343
+      ],
+      "crop": "egyptian-06-09.png",
+      "width": 45,
+      "height": 51,
+      "ink_segments": 414,
+      "outline_segments": 478
+    },
+    {
+      "catalog_id": 702,
+      "name": "Egyptian ref 06-10",
+      "source_box": [
+        514,
+        286,
+        571,
+        343
+      ],
+      "crop": "egyptian-06-10.png",
+      "width": 51,
+      "height": 51,
+      "ink_segments": 310,
+      "outline_segments": 344
+    },
+    {
+      "catalog_id": 703,
+      "name": "Egyptian ref 06-11",
+      "source_box": [
+        571,
+        286,
+        629,
+        343
+      ],
+      "crop": "egyptian-06-11.png",
+      "width": 55,
+      "height": 53,
+      "ink_segments": 235,
+      "outline_segments": 478
+    },
+    {
+      "catalog_id": 704,
+      "name": "Egyptian ref 06-12",
+      "source_box": [
+        629,
+        286,
+        686,
+        343
+      ],
+      "crop": "egyptian-06-12.png",
+      "width": 49,
+      "height": 48,
+      "ink_segments": 224,
+      "outline_segments": 372
+    },
+    {
+      "catalog_id": 705,
+      "name": "Egyptian ref 06-13",
+      "source_box": [
+        686,
+        286,
+        743,
+        343
+      ],
+      "crop": "egyptian-06-13.png",
+      "width": 45,
+      "height": 47,
+      "ink_segments": 154,
+      "outline_segments": 362
+    },
+    {
+      "catalog_id": 706,
+      "name": "Egyptian ref 06-14",
+      "source_box": [
+        743,
+        286,
+        800,
+        343
+      ],
+      "crop": "egyptian-06-14.png",
+      "width": 52,
+      "height": 45,
+      "ink_segments": 230,
+      "outline_segments": 508
+    },
+    {
+      "catalog_id": 707,
+      "name": "Egyptian ref 07-01",
+      "source_box": [
+        0,
+        343,
+        57,
+        400
+      ],
+      "crop": "egyptian-07-01.png",
+      "width": 40,
+      "height": 39,
+      "ink_segments": 273,
+      "outline_segments": 374
+    },
+    {
+      "catalog_id": 708,
+      "name": "Egyptian ref 07-02",
+      "source_box": [
+        57,
+        343,
+        114,
+        400
+      ],
+      "crop": "egyptian-07-02.png",
+      "width": 49,
+      "height": 34,
+      "ink_segments": 434,
+      "outline_segments": 630
+    },
+    {
+      "catalog_id": 709,
+      "name": "Egyptian ref 07-03",
+      "source_box": [
+        114,
+        343,
+        171,
+        400
+      ],
+      "crop": "egyptian-07-03.png",
+      "width": 54,
+      "height": 54,
+      "ink_segments": 232,
+      "outline_segments": 388
+    },
+    {
+      "catalog_id": 710,
+      "name": "Egyptian ref 07-04",
+      "source_box": [
+        171,
+        343,
+        229,
+        400
+      ],
+      "crop": "egyptian-07-04.png",
+      "width": 49,
+      "height": 27,
+      "ink_segments": 125,
+      "outline_segments": 212
+    },
+    {
+      "catalog_id": 711,
+      "name": "Egyptian ref 07-05",
+      "source_box": [
+        229,
+        343,
+        286,
+        400
+      ],
+      "crop": "egyptian-07-05.png",
+      "width": 52,
+      "height": 50,
+      "ink_segments": 591,
+      "outline_segments": 528
+    },
+    {
+      "catalog_id": 712,
+      "name": "Egyptian ref 07-06",
+      "source_box": [
+        286,
+        343,
+        343,
+        400
+      ],
+      "crop": "egyptian-07-06.png",
+      "width": 46,
+      "height": 50,
+      "ink_segments": 396,
+      "outline_segments": 448
+    },
+    {
+      "catalog_id": 713,
+      "name": "Egyptian ref 07-07",
+      "source_box": [
+        343,
+        343,
+        400,
+        400
+      ],
+      "crop": "egyptian-07-07.png",
+      "width": 36,
+      "height": 46,
+      "ink_segments": 204,
+      "outline_segments": 308
+    },
+    {
+      "catalog_id": 714,
+      "name": "Egyptian ref 07-08",
+      "source_box": [
+        400,
+        343,
+        457,
+        400
+      ],
+      "crop": "egyptian-07-08.png",
+      "width": 54,
+      "height": 45,
+      "ink_segments": 295,
+      "outline_segments": 478
+    },
+    {
+      "catalog_id": 715,
+      "name": "Egyptian ref 07-09",
+      "source_box": [
+        457,
+        343,
+        514,
+        400
+      ],
+      "crop": "egyptian-07-09.png",
+      "width": 52,
+      "height": 46,
+      "ink_segments": 370,
+      "outline_segments": 562
+    },
+    {
+      "catalog_id": 716,
+      "name": "Egyptian ref 07-10",
+      "source_box": [
+        514,
+        343,
+        571,
+        400
+      ],
+      "crop": "egyptian-07-10.png",
+      "width": 54,
+      "height": 40,
+      "ink_segments": 293,
+      "outline_segments": 520
+    },
+    {
+      "catalog_id": 717,
+      "name": "Egyptian ref 07-11",
+      "source_box": [
+        571,
+        343,
+        629,
+        400
+      ],
+      "crop": "egyptian-07-11.png",
+      "width": 48,
+      "height": 50,
+      "ink_segments": 302,
+      "outline_segments": 486
+    },
+    {
+      "catalog_id": 718,
+      "name": "Egyptian ref 07-12",
+      "source_box": [
+        629,
+        343,
+        686,
+        400
+      ],
+      "crop": "egyptian-07-12.png",
+      "width": 38,
+      "height": 53,
+      "ink_segments": 327,
+      "outline_segments": 424
+    },
+    {
+      "catalog_id": 719,
+      "name": "Egyptian ref 07-13",
+      "source_box": [
+        686,
+        343,
+        743,
+        400
+      ],
+      "crop": "egyptian-07-13.png",
+      "width": 55,
+      "height": 48,
+      "ink_segments": 449,
+      "outline_segments": 502
+    },
+    {
+      "catalog_id": 720,
+      "name": "Egyptian ref 07-14",
+      "source_box": [
+        743,
+        343,
+        800,
+        400
+      ],
+      "crop": "egyptian-07-14.png",
+      "width": 30,
+      "height": 54,
+      "ink_segments": 225,
+      "outline_segments": 290
+    },
+    {
+      "catalog_id": 721,
+      "name": "Egyptian ref 08-01",
+      "source_box": [
+        0,
+        400,
+        57,
+        457
+      ],
+      "crop": "egyptian-08-01.png",
+      "width": 48,
+      "height": 45,
+      "ink_segments": 289,
+      "outline_segments": 392
+    },
+    {
+      "catalog_id": 722,
+      "name": "Egyptian ref 08-02",
+      "source_box": [
+        57,
+        400,
+        114,
+        457
+      ],
+      "crop": "egyptian-08-02.png",
+      "width": 51,
+      "height": 41,
+      "ink_segments": 232,
+      "outline_segments": 464
+    },
+    {
+      "catalog_id": 723,
+      "name": "Egyptian ref 08-03",
+      "source_box": [
+        114,
+        400,
+        171,
+        457
+      ],
+      "crop": "egyptian-08-03.png",
+      "width": 35,
+      "height": 49,
+      "ink_segments": 292,
+      "outline_segments": 320
+    },
+    {
+      "catalog_id": 724,
+      "name": "Egyptian ref 08-04",
+      "source_box": [
+        171,
+        400,
+        229,
+        457
+      ],
+      "crop": "egyptian-08-04.png",
+      "width": 51,
+      "height": 51,
+      "ink_segments": 375,
+      "outline_segments": 616
+    },
+    {
+      "catalog_id": 725,
+      "name": "Egyptian ref 08-05",
+      "source_box": [
+        229,
+        400,
+        286,
+        457
+      ],
+      "crop": "egyptian-08-05.png",
+      "width": 50,
+      "height": 53,
+      "ink_segments": 481,
+      "outline_segments": 442
+    },
+    {
+      "catalog_id": 726,
+      "name": "Egyptian ref 08-06",
+      "source_box": [
+        286,
+        400,
+        343,
+        457
+      ],
+      "crop": "egyptian-08-06.png",
+      "width": 54,
+      "height": 47,
+      "ink_segments": 437,
+      "outline_segments": 430
+    },
+    {
+      "catalog_id": 727,
+      "name": "Egyptian ref 08-07",
+      "source_box": [
+        343,
+        400,
+        400,
+        457
+      ],
+      "crop": "egyptian-08-07.png",
+      "width": 43,
+      "height": 49,
+      "ink_segments": 404,
+      "outline_segments": 462
+    },
+    {
+      "catalog_id": 728,
+      "name": "Egyptian ref 08-08",
+      "source_box": [
+        400,
+        400,
+        457,
+        457
+      ],
+      "crop": "egyptian-08-08.png",
+      "width": 53,
+      "height": 51,
+      "ink_segments": 281,
+      "outline_segments": 316
+    },
+    {
+      "catalog_id": 729,
+      "name": "Egyptian ref 08-09",
+      "source_box": [
+        457,
+        400,
+        514,
+        457
+      ],
+      "crop": "egyptian-08-09.png",
+      "width": 43,
+      "height": 41,
+      "ink_segments": 278,
+      "outline_segments": 238
+    },
+    {
+      "catalog_id": 730,
+      "name": "Egyptian ref 08-10",
+      "source_box": [
+        514,
+        400,
+        571,
+        457
+      ],
+      "crop": "egyptian-08-10.png",
+      "width": 53,
+      "height": 50,
+      "ink_segments": 539,
+      "outline_segments": 612
+    },
+    {
+      "catalog_id": 731,
+      "name": "Egyptian ref 08-11",
+      "source_box": [
+        571,
+        400,
+        629,
+        457
+      ],
+      "crop": "egyptian-08-11.png",
+      "width": 44,
+      "height": 43,
+      "ink_segments": 222,
+      "outline_segments": 322
+    },
+    {
+      "catalog_id": 732,
+      "name": "Egyptian ref 08-12",
+      "source_box": [
+        629,
+        400,
+        686,
+        457
+      ],
+      "crop": "egyptian-08-12.png",
+      "width": 40,
+      "height": 50,
+      "ink_segments": 291,
+      "outline_segments": 352
+    },
+    {
+      "catalog_id": 733,
+      "name": "Egyptian ref 08-13",
+      "source_box": [
+        686,
+        400,
+        743,
+        457
+      ],
+      "crop": "egyptian-08-13.png",
+      "width": 48,
+      "height": 51,
+      "ink_segments": 330,
+      "outline_segments": 374
+    },
+    {
+      "catalog_id": 734,
+      "name": "Egyptian ref 08-14",
+      "source_box": [
+        743,
+        400,
+        800,
+        457
+      ],
+      "crop": "egyptian-08-14.png",
+      "width": 48,
+      "height": 51,
+      "ink_segments": 326,
+      "outline_segments": 408
+    },
+    {
+      "catalog_id": 735,
+      "name": "Egyptian ref 09-01",
+      "source_box": [
+        0,
+        457,
+        57,
+        514
+      ],
+      "crop": "egyptian-09-01.png",
+      "width": 51,
+      "height": 47,
+      "ink_segments": 206,
+      "outline_segments": 334
+    },
+    {
+      "catalog_id": 736,
+      "name": "Egyptian ref 09-02",
+      "source_box": [
+        57,
+        457,
+        114,
+        514
+      ],
+      "crop": "egyptian-09-02.png",
+      "width": 25,
+      "height": 48,
+      "ink_segments": 232,
+      "outline_segments": 316
+    },
+    {
+      "catalog_id": 737,
+      "name": "Egyptian ref 09-03",
+      "source_box": [
+        114,
+        457,
+        171,
+        514
+      ],
+      "crop": "egyptian-09-03.png",
+      "width": 44,
+      "height": 44,
+      "ink_segments": 288,
+      "outline_segments": 348
+    },
+    {
+      "catalog_id": 738,
+      "name": "Egyptian ref 09-04",
+      "source_box": [
+        171,
+        457,
+        229,
+        514
+      ],
+      "crop": "egyptian-09-04.png",
+      "width": 52,
+      "height": 40,
+      "ink_segments": 208,
+      "outline_segments": 332
+    },
+    {
+      "catalog_id": 739,
+      "name": "Egyptian ref 09-05",
+      "source_box": [
+        229,
+        457,
+        286,
+        514
+      ],
+      "crop": "egyptian-09-05.png",
+      "width": 32,
+      "height": 49,
+      "ink_segments": 292,
+      "outline_segments": 250
+    },
+    {
+      "catalog_id": 740,
+      "name": "Egyptian ref 09-06",
+      "source_box": [
+        286,
+        457,
+        343,
+        514
+      ],
+      "crop": "egyptian-09-06.png",
+      "width": 48,
+      "height": 47,
+      "ink_segments": 327,
+      "outline_segments": 450
+    },
+    {
+      "catalog_id": 741,
+      "name": "Egyptian ref 09-07",
+      "source_box": [
+        343,
+        457,
+        400,
+        514
+      ],
+      "crop": "egyptian-09-07.png",
+      "width": 52,
+      "height": 49,
+      "ink_segments": 521,
+      "outline_segments": 620
+    },
+    {
+      "catalog_id": 742,
+      "name": "Egyptian ref 09-08",
+      "source_box": [
+        400,
+        457,
+        457,
+        514
+      ],
+      "crop": "egyptian-09-08.png",
+      "width": 48,
+      "height": 41,
+      "ink_segments": 288,
+      "outline_segments": 334
+    },
+    {
+      "catalog_id": 743,
+      "name": "Egyptian ref 09-09",
+      "source_box": [
+        457,
+        457,
+        514,
+        514
+      ],
+      "crop": "egyptian-09-09.png",
+      "width": 40,
+      "height": 54,
+      "ink_segments": 230,
+      "outline_segments": 416
+    },
+    {
+      "catalog_id": 744,
+      "name": "Egyptian ref 09-10",
+      "source_box": [
+        514,
+        457,
+        571,
+        514
+      ],
+      "crop": "egyptian-09-10.png",
+      "width": 52,
+      "height": 48,
+      "ink_segments": 397,
+      "outline_segments": 500
+    },
+    {
+      "catalog_id": 745,
+      "name": "Egyptian ref 09-11",
+      "source_box": [
+        571,
+        457,
+        629,
+        514
+      ],
+      "crop": "egyptian-09-11.png",
+      "width": 41,
+      "height": 49,
+      "ink_segments": 180,
+      "outline_segments": 252
+    },
+    {
+      "catalog_id": 746,
+      "name": "Egyptian ref 09-12",
+      "source_box": [
+        629,
+        457,
+        686,
+        514
+      ],
+      "crop": "egyptian-09-12.png",
+      "width": 48,
+      "height": 48,
+      "ink_segments": 338,
+      "outline_segments": 472
+    },
+    {
+      "catalog_id": 747,
+      "name": "Egyptian ref 09-13",
+      "source_box": [
+        686,
+        457,
+        743,
+        514
+      ],
+      "crop": "egyptian-09-13.png",
+      "width": 53,
+      "height": 48,
+      "ink_segments": 395,
+      "outline_segments": 424
+    },
+    {
+      "catalog_id": 748,
+      "name": "Egyptian ref 09-14",
+      "source_box": [
+        743,
+        457,
+        800,
+        514
+      ],
+      "crop": "egyptian-09-14.png",
+      "width": 51,
+      "height": 50,
+      "ink_segments": 409,
+      "outline_segments": 484
+    },
+    {
+      "catalog_id": 749,
+      "name": "Egyptian ref 10-01",
+      "source_box": [
+        0,
+        514,
+        57,
+        571
+      ],
+      "crop": "egyptian-10-01.png",
+      "width": 40,
+      "height": 50,
+      "ink_segments": 265,
+      "outline_segments": 340
+    },
+    {
+      "catalog_id": 750,
+      "name": "Egyptian ref 10-02",
+      "source_box": [
+        57,
+        514,
+        114,
+        571
+      ],
+      "crop": "egyptian-10-02.png",
+      "width": 52,
+      "height": 50,
+      "ink_segments": 387,
+      "outline_segments": 626
+    },
+    {
+      "catalog_id": 751,
+      "name": "Egyptian ref 10-03",
+      "source_box": [
+        114,
+        514,
+        171,
+        571
+      ],
+      "crop": "egyptian-10-03.png",
+      "width": 37,
+      "height": 52,
+      "ink_segments": 309,
+      "outline_segments": 316
+    },
+    {
+      "catalog_id": 752,
+      "name": "Egyptian ref 10-04",
+      "source_box": [
+        171,
+        514,
+        229,
+        571
+      ],
+      "crop": "egyptian-10-04.png",
+      "width": 53,
+      "height": 49,
+      "ink_segments": 358,
+      "outline_segments": 532
+    },
+    {
+      "catalog_id": 753,
+      "name": "Egyptian ref 10-05",
+      "source_box": [
+        229,
+        514,
+        286,
+        571
+      ],
+      "crop": "egyptian-10-05.png",
+      "width": 49,
+      "height": 46,
+      "ink_segments": 398,
+      "outline_segments": 640
+    },
+    {
+      "catalog_id": 754,
+      "name": "Egyptian ref 10-06",
+      "source_box": [
+        286,
+        514,
+        343,
+        571
+      ],
+      "crop": "egyptian-10-06.png",
+      "width": 52,
+      "height": 46,
+      "ink_segments": 207,
+      "outline_segments": 454
+    },
+    {
+      "catalog_id": 755,
+      "name": "Egyptian ref 10-07",
+      "source_box": [
+        343,
+        514,
+        400,
+        571
+      ],
+      "crop": "egyptian-10-07.png",
+      "width": 53,
+      "height": 46,
+      "ink_segments": 285,
+      "outline_segments": 502
+    },
+    {
+      "catalog_id": 756,
+      "name": "Egyptian ref 10-08",
+      "source_box": [
+        400,
+        514,
+        457,
+        571
+      ],
+      "crop": "egyptian-10-08.png",
+      "width": 50,
+      "height": 45,
+      "ink_segments": 155,
+      "outline_segments": 246
+    },
+    {
+      "catalog_id": 757,
+      "name": "Egyptian ref 10-09",
+      "source_box": [
+        457,
+        514,
+        514,
+        571
+      ],
+      "crop": "egyptian-10-09.png",
+      "width": 47,
+      "height": 51,
+      "ink_segments": 398,
+      "outline_segments": 484
+    },
+    {
+      "catalog_id": 758,
+      "name": "Egyptian ref 10-10",
+      "source_box": [
+        514,
+        514,
+        571,
+        571
+      ],
+      "crop": "egyptian-10-10.png",
+      "width": 53,
+      "height": 40,
+      "ink_segments": 217,
+      "outline_segments": 326
+    },
+    {
+      "catalog_id": 759,
+      "name": "Egyptian ref 10-11",
+      "source_box": [
+        571,
+        514,
+        629,
+        571
+      ],
+      "crop": "egyptian-10-11.png",
+      "width": 52,
+      "height": 34,
+      "ink_segments": 299,
+      "outline_segments": 738
+    },
+    {
+      "catalog_id": 760,
+      "name": "Egyptian ref 10-12",
+      "source_box": [
+        629,
+        514,
+        686,
+        571
+      ],
+      "crop": "egyptian-10-12.png",
+      "width": 55,
+      "height": 50,
+      "ink_segments": 236,
+      "outline_segments": 380
+    },
+    {
+      "catalog_id": 761,
+      "name": "Egyptian ref 10-13",
+      "source_box": [
+        686,
+        514,
+        743,
+        571
+      ],
+      "crop": "egyptian-10-13.png",
+      "width": 50,
+      "height": 51,
+      "ink_segments": 320,
+      "outline_segments": 742
+    },
+    {
+      "catalog_id": 762,
+      "name": "Egyptian ref 10-14",
+      "source_box": [
+        743,
+        514,
+        800,
+        571
+      ],
+      "crop": "egyptian-10-14.png",
+      "width": 30,
+      "height": 48,
+      "ink_segments": 234,
+      "outline_segments": 316
+    },
+    {
+      "catalog_id": 763,
+      "name": "Egyptian ref 11-01",
+      "source_box": [
+        0,
+        571,
+        57,
+        629
+      ],
+      "crop": "egyptian-11-01.png",
+      "width": 49,
+      "height": 42,
+      "ink_segments": 353,
+      "outline_segments": 442
+    },
+    {
+      "catalog_id": 764,
+      "name": "Egyptian ref 11-02",
+      "source_box": [
+        57,
+        571,
+        114,
+        629
+      ],
+      "crop": "egyptian-11-02.png",
+      "width": 48,
+      "height": 44,
+      "ink_segments": 236,
+      "outline_segments": 388
+    },
+    {
+      "catalog_id": 765,
+      "name": "Egyptian ref 11-03",
+      "source_box": [
+        114,
+        571,
+        171,
+        629
+      ],
+      "crop": "egyptian-11-03.png",
+      "width": 46,
+      "height": 50,
+      "ink_segments": 337,
+      "outline_segments": 394
+    },
+    {
+      "catalog_id": 766,
+      "name": "Egyptian ref 11-04",
+      "source_box": [
+        171,
+        571,
+        229,
+        629
+      ],
+      "crop": "egyptian-11-04.png",
+      "width": 50,
+      "height": 50,
+      "ink_segments": 496,
+      "outline_segments": 502
+    },
+    {
+      "catalog_id": 767,
+      "name": "Egyptian ref 11-05",
+      "source_box": [
+        229,
+        571,
+        286,
+        629
+      ],
+      "crop": "egyptian-11-05.png",
+      "width": 48,
+      "height": 52,
+      "ink_segments": 191,
+      "outline_segments": 378
+    },
+    {
+      "catalog_id": 768,
+      "name": "Egyptian ref 11-06",
+      "source_box": [
+        286,
+        571,
+        343,
+        629
+      ],
+      "crop": "egyptian-11-06.png",
+      "width": 27,
+      "height": 53,
+      "ink_segments": 264,
+      "outline_segments": 308
+    },
+    {
+      "catalog_id": 769,
+      "name": "Egyptian ref 11-07",
+      "source_box": [
+        343,
+        571,
+        400,
+        629
+      ],
+      "crop": "egyptian-11-07.png",
+      "width": 53,
+      "height": 16,
+      "ink_segments": 82,
+      "outline_segments": 186
+    },
+    {
+      "catalog_id": 770,
+      "name": "Egyptian ref 11-08",
+      "source_box": [
+        400,
+        571,
+        457,
+        629
+      ],
+      "crop": "egyptian-11-08.png",
+      "width": 50,
+      "height": 50,
+      "ink_segments": 230,
+      "outline_segments": 400
+    },
+    {
+      "catalog_id": 771,
+      "name": "Egyptian ref 11-09",
+      "source_box": [
+        457,
+        571,
+        514,
+        629
+      ],
+      "crop": "egyptian-11-09.png",
+      "width": 34,
+      "height": 50,
+      "ink_segments": 174,
+      "outline_segments": 284
+    },
+    {
+      "catalog_id": 772,
+      "name": "Egyptian ref 11-10",
+      "source_box": [
+        514,
+        571,
+        571,
+        629
+      ],
+      "crop": "egyptian-11-10.png",
+      "width": 54,
+      "height": 48,
+      "ink_segments": 221,
+      "outline_segments": 412
+    },
+    {
+      "catalog_id": 773,
+      "name": "Egyptian ref 11-11",
+      "source_box": [
+        571,
+        571,
+        629,
+        629
+      ],
+      "crop": "egyptian-11-11.png",
+      "width": 47,
+      "height": 54,
+      "ink_segments": 417,
+      "outline_segments": 474
+    },
+    {
+      "catalog_id": 774,
+      "name": "Egyptian ref 11-12",
+      "source_box": [
+        629,
+        571,
+        686,
+        629
+      ],
+      "crop": "egyptian-11-12.png",
+      "width": 54,
+      "height": 44,
+      "ink_segments": 253,
+      "outline_segments": 496
+    },
+    {
+      "catalog_id": 775,
+      "name": "Egyptian ref 11-13",
+      "source_box": [
+        686,
+        571,
+        743,
+        629
+      ],
+      "crop": "egyptian-11-13.png",
+      "width": 46,
+      "height": 46,
+      "ink_segments": 159,
+      "outline_segments": 328
+    },
+    {
+      "catalog_id": 776,
+      "name": "Egyptian ref 11-14",
+      "source_box": [
+        743,
+        571,
+        800,
+        629
+      ],
+      "crop": "egyptian-11-14.png",
+      "width": 55,
+      "height": 49,
+      "ink_segments": 630,
+      "outline_segments": 518
+    },
+    {
+      "catalog_id": 777,
+      "name": "Egyptian ref 12-01",
+      "source_box": [
+        0,
+        629,
+        57,
+        686
+      ],
+      "crop": "egyptian-12-01.png",
+      "width": 32,
+      "height": 52,
+      "ink_segments": 267,
+      "outline_segments": 342
+    },
+    {
+      "catalog_id": 778,
+      "name": "Egyptian ref 12-02",
+      "source_box": [
+        57,
+        629,
+        114,
+        686
+      ],
+      "crop": "egyptian-12-02.png",
+      "width": 51,
+      "height": 46,
+      "ink_segments": 297,
+      "outline_segments": 426
+    },
+    {
+      "catalog_id": 779,
+      "name": "Egyptian ref 12-03",
+      "source_box": [
+        114,
+        629,
+        171,
+        686
+      ],
+      "crop": "egyptian-12-03.png",
+      "width": 41,
+      "height": 51,
+      "ink_segments": 227,
+      "outline_segments": 324
+    },
+    {
+      "catalog_id": 780,
+      "name": "Egyptian ref 12-04",
+      "source_box": [
+        171,
+        629,
+        229,
+        686
+      ],
+      "crop": "egyptian-12-04.png",
+      "width": 52,
+      "height": 51,
+      "ink_segments": 407,
+      "outline_segments": 574
+    },
+    {
+      "catalog_id": 781,
+      "name": "Egyptian ref 12-05",
+      "source_box": [
+        229,
+        629,
+        286,
+        686
+      ],
+      "crop": "egyptian-12-05.png",
+      "width": 49,
+      "height": 40,
+      "ink_segments": 230,
+      "outline_segments": 340
+    },
+    {
+      "catalog_id": 782,
+      "name": "Egyptian ref 12-06",
+      "source_box": [
+        286,
+        629,
+        343,
+        686
+      ],
+      "crop": "egyptian-12-06.png",
+      "width": 50,
+      "height": 49,
+      "ink_segments": 199,
+      "outline_segments": 358
+    },
+    {
+      "catalog_id": 783,
+      "name": "Egyptian ref 12-07",
+      "source_box": [
+        343,
+        629,
+        400,
+        686
+      ],
+      "crop": "egyptian-12-07.png",
+      "width": 55,
+      "height": 45,
+      "ink_segments": 187,
+      "outline_segments": 350
+    },
+    {
+      "catalog_id": 784,
+      "name": "Egyptian ref 12-08",
+      "source_box": [
+        400,
+        629,
+        457,
+        686
+      ],
+      "crop": "egyptian-12-08.png",
+      "width": 31,
+      "height": 53,
+      "ink_segments": 298,
+      "outline_segments": 388
+    },
+    {
+      "catalog_id": 785,
+      "name": "Egyptian ref 12-09",
+      "source_box": [
+        457,
+        629,
+        514,
+        686
+      ],
+      "crop": "egyptian-12-09.png",
+      "width": 49,
+      "height": 46,
+      "ink_segments": 352,
+      "outline_segments": 434
+    },
+    {
+      "catalog_id": 786,
+      "name": "Egyptian ref 12-10",
+      "source_box": [
+        514,
+        629,
+        571,
+        686
+      ],
+      "crop": "egyptian-12-10.png",
+      "width": 32,
+      "height": 51,
+      "ink_segments": 397,
+      "outline_segments": 390
+    },
+    {
+      "catalog_id": 787,
+      "name": "Egyptian ref 12-11",
+      "source_box": [
+        571,
+        629,
+        629,
+        686
+      ],
+      "crop": "egyptian-12-11.png",
+      "width": 40,
+      "height": 49,
+      "ink_segments": 402,
+      "outline_segments": 518
+    },
+    {
+      "catalog_id": 788,
+      "name": "Egyptian ref 12-12",
+      "source_box": [
+        629,
+        629,
+        686,
+        686
+      ],
+      "crop": "egyptian-12-12.png",
+      "width": 46,
+      "height": 51,
+      "ink_segments": 344,
+      "outline_segments": 410
+    },
+    {
+      "catalog_id": 789,
+      "name": "Egyptian ref 12-13",
+      "source_box": [
+        686,
+        629,
+        743,
+        686
+      ],
+      "crop": "egyptian-12-13.png",
+      "width": 47,
+      "height": 46,
+      "ink_segments": 284,
+      "outline_segments": 400
+    },
+    {
+      "catalog_id": 790,
+      "name": "Egyptian ref 12-14",
+      "source_box": [
+        743,
+        629,
+        800,
+        686
+      ],
+      "crop": "egyptian-12-14.png",
+      "width": 51,
+      "height": 49,
+      "ink_segments": 183,
+      "outline_segments": 368
+    },
+    {
+      "catalog_id": 791,
+      "name": "Egyptian ref 13-01",
+      "source_box": [
+        0,
+        686,
+        57,
+        743
+      ],
+      "crop": "egyptian-13-01.png",
+      "width": 52,
+      "height": 47,
+      "ink_segments": 309,
+      "outline_segments": 506
+    },
+    {
+      "catalog_id": 792,
+      "name": "Egyptian ref 13-02",
+      "source_box": [
+        57,
+        686,
+        114,
+        743
+      ],
+      "crop": "egyptian-13-02.png",
+      "width": 51,
+      "height": 50,
+      "ink_segments": 237,
+      "outline_segments": 458
+    },
+    {
+      "catalog_id": 793,
+      "name": "Egyptian ref 13-03",
+      "source_box": [
+        114,
+        686,
+        171,
+        743
+      ],
+      "crop": "egyptian-13-03.png",
+      "width": 39,
+      "height": 48,
+      "ink_segments": 226,
+      "outline_segments": 292
+    },
+    {
+      "catalog_id": 794,
+      "name": "Egyptian ref 13-04",
+      "source_box": [
+        171,
+        686,
+        229,
+        743
+      ],
+      "crop": "egyptian-13-04.png",
+      "width": 50,
+      "height": 45,
+      "ink_segments": 188,
+      "outline_segments": 422
+    },
+    {
+      "catalog_id": 795,
+      "name": "Egyptian ref 13-05",
+      "source_box": [
+        229,
+        686,
+        286,
+        743
+      ],
+      "crop": "egyptian-13-05.png",
+      "width": 53,
+      "height": 44,
+      "ink_segments": 269,
+      "outline_segments": 424
+    },
+    {
+      "catalog_id": 796,
+      "name": "Egyptian ref 13-06",
+      "source_box": [
+        286,
+        686,
+        343,
+        743
+      ],
+      "crop": "egyptian-13-06.png",
+      "width": 50,
+      "height": 48,
+      "ink_segments": 358,
+      "outline_segments": 346
+    },
+    {
+      "catalog_id": 797,
+      "name": "Egyptian ref 13-07",
+      "source_box": [
+        343,
+        686,
+        400,
+        743
+      ],
+      "crop": "egyptian-13-07.png",
+      "width": 43,
+      "height": 49,
+      "ink_segments": 276,
+      "outline_segments": 486
+    },
+    {
+      "catalog_id": 798,
+      "name": "Egyptian ref 13-08",
+      "source_box": [
+        400,
+        686,
+        457,
+        743
+      ],
+      "crop": "egyptian-13-08.png",
+      "width": 40,
+      "height": 53,
+      "ink_segments": 307,
+      "outline_segments": 386
+    },
+    {
+      "catalog_id": 799,
+      "name": "Egyptian ref 13-09",
+      "source_box": [
+        457,
+        686,
+        514,
+        743
+      ],
+      "crop": "egyptian-13-09.png",
+      "width": 49,
+      "height": 52,
+      "ink_segments": 646,
+      "outline_segments": 652
+    },
+    {
+      "catalog_id": 800,
+      "name": "Egyptian ref 13-10",
+      "source_box": [
+        514,
+        686,
+        571,
+        743
+      ],
+      "crop": "egyptian-13-10.png",
+      "width": 47,
+      "height": 51,
+      "ink_segments": 249,
+      "outline_segments": 318
+    },
+    {
+      "catalog_id": 801,
+      "name": "Egyptian ref 13-11",
+      "source_box": [
+        571,
+        686,
+        629,
+        743
+      ],
+      "crop": "egyptian-13-11.png",
+      "width": 50,
+      "height": 52,
+      "ink_segments": 318,
+      "outline_segments": 412
+    },
+    {
+      "catalog_id": 802,
+      "name": "Egyptian ref 13-12",
+      "source_box": [
+        629,
+        686,
+        686,
+        743
+      ],
+      "crop": "egyptian-13-12.png",
+      "width": 46,
+      "height": 40,
+      "ink_segments": 292,
+      "outline_segments": 320
+    },
+    {
+      "catalog_id": 803,
+      "name": "Egyptian ref 13-13",
+      "source_box": [
+        686,
+        686,
+        743,
+        743
+      ],
+      "crop": "egyptian-13-13.png",
+      "width": 56,
+      "height": 48,
+      "ink_segments": 321,
+      "outline_segments": 496
+    },
+    {
+      "catalog_id": 804,
+      "name": "Egyptian ref 13-14",
+      "source_box": [
+        743,
+        686,
+        800,
+        743
+      ],
+      "crop": "egyptian-13-14.png",
+      "width": 51,
+      "height": 46,
+      "ink_segments": 159,
+      "outline_segments": 276
+    },
+    {
+      "catalog_id": 805,
+      "name": "Egyptian ref 14-01",
+      "source_box": [
+        0,
+        743,
+        57,
+        800
+      ],
+      "crop": "egyptian-14-01.png",
+      "width": 47,
+      "height": 47,
+      "ink_segments": 248,
+      "outline_segments": 324
+    },
+    {
+      "catalog_id": 806,
+      "name": "Egyptian ref 14-02",
+      "source_box": [
+        57,
+        743,
+        114,
+        800
+      ],
+      "crop": "egyptian-14-02.png",
+      "width": 45,
+      "height": 53,
+      "ink_segments": 241,
+      "outline_segments": 324
+    },
+    {
+      "catalog_id": 807,
+      "name": "Egyptian ref 14-03",
+      "source_box": [
+        114,
+        743,
+        171,
+        800
+      ],
+      "crop": "egyptian-14-03.png",
+      "width": 43,
+      "height": 48,
+      "ink_segments": 126,
+      "outline_segments": 228
+    },
+    {
+      "catalog_id": 808,
+      "name": "Egyptian ref 14-04",
+      "source_box": [
+        171,
+        743,
+        229,
+        800
+      ],
+      "crop": "egyptian-14-04.png",
+      "width": 52,
+      "height": 42,
+      "ink_segments": 257,
+      "outline_segments": 340
+    },
+    {
+      "catalog_id": 809,
+      "name": "Egyptian ref 14-05",
+      "source_box": [
+        229,
+        743,
+        286,
+        800
+      ],
+      "crop": "egyptian-14-05.png",
+      "width": 51,
+      "height": 42,
+      "ink_segments": 232,
+      "outline_segments": 402
+    },
+    {
+      "catalog_id": 810,
+      "name": "Egyptian ref 14-06",
+      "source_box": [
+        286,
+        743,
+        343,
+        800
+      ],
+      "crop": "egyptian-14-06.png",
+      "width": 41,
+      "height": 51,
+      "ink_segments": 305,
+      "outline_segments": 348
+    },
+    {
+      "catalog_id": 811,
+      "name": "Egyptian ref 14-07",
+      "source_box": [
+        343,
+        743,
+        400,
+        800
+      ],
+      "crop": "egyptian-14-07.png",
+      "width": 55,
+      "height": 47,
+      "ink_segments": 378,
+      "outline_segments": 504
+    },
+    {
+      "catalog_id": 812,
+      "name": "Egyptian ref 14-08",
+      "source_box": [
+        400,
+        743,
+        457,
+        800
+      ],
+      "crop": "egyptian-14-08.png",
+      "width": 51,
+      "height": 46,
+      "ink_segments": 371,
+      "outline_segments": 730
+    },
+    {
+      "catalog_id": 813,
+      "name": "Egyptian ref 14-09",
+      "source_box": [
+        457,
+        743,
+        514,
+        800
+      ],
+      "crop": "egyptian-14-09.png",
+      "width": 31,
+      "height": 50,
+      "ink_segments": 215,
+      "outline_segments": 290
+    },
+    {
+      "catalog_id": 814,
+      "name": "Egyptian ref 14-10",
+      "source_box": [
+        514,
+        743,
+        571,
+        800
+      ],
+      "crop": "egyptian-14-10.png",
+      "width": 47,
+      "height": 32,
+      "ink_segments": 76,
+      "outline_segments": 330
+    },
+    {
+      "catalog_id": 815,
+      "name": "Egyptian ref 14-11",
+      "source_box": [
+        571,
+        743,
+        629,
+        800
+      ],
+      "crop": "egyptian-14-11.png",
+      "width": 51,
+      "height": 40,
+      "ink_segments": 235,
+      "outline_segments": 332
+    },
+    {
+      "catalog_id": 816,
+      "name": "Egyptian ref 14-12",
+      "source_box": [
+        629,
+        743,
+        686,
+        800
+      ],
+      "crop": "egyptian-14-12.png",
+      "width": 52,
+      "height": 51,
+      "ink_segments": 352,
+      "outline_segments": 534
+    },
+    {
+      "catalog_id": 817,
+      "name": "Egyptian ref 14-13",
+      "source_box": [
+        686,
+        743,
+        743,
+        800
+      ],
+      "crop": "egyptian-14-13.png",
+      "width": 54,
+      "height": 46,
+      "ink_segments": 370,
+      "outline_segments": 724
+    },
+    {
+      "catalog_id": 818,
+      "name": "Egyptian ref 14-14",
+      "source_box": [
+        743,
+        743,
+        800,
+        800
+      ],
+      "crop": "egyptian-14-14.png",
+      "width": 49,
+      "height": 47,
+      "ink_segments": 279,
+      "outline_segments": 440
+    }
+  ]
+}

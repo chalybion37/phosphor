@@ -1,0 +1,9 @@
+The eternal-knot vector outlines are adapted from AnonMoos's PostScript geometry
+for Endless-Knot 9crossings-7significant outlined.svg (2011), dedicated to the
+public domain by its author:
+https://commons.wikimedia.org/wiki/File:Endless-Knot_9crossings-7significant_outlined.svg
+The crossing layout is retained as line geometry for Phosphor's vector renderer.
+
+The yin-yang outline and adjustable Archimedean spiral are generated procedurally
+from circles and polar coordinates. These are visual assets; no transliteration,
+ritual interpretation or historical claims are encoded in the application.

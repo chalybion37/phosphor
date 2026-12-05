@@ -1,0 +1,4 @@
+Phosphor original source: Copyright 2026 Phosphor contributors.
+Licensed under GPL-3.0-or-later, without warranty. The complete GPL version 3 is
+provided in ../Licenses/GPL-3.txt. JUCE and SDL retain their respective copyrights
+and licenses; see the bundled unchanged dependency archives and ../Licenses.

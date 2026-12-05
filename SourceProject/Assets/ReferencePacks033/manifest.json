@@ -1,0 +1,1381 @@
+{
+  "legacy_count": 819,
+  "new_count": 932,
+  "symbols": [
+    {
+      "catalog_id": 819,
+      "name": "Hexagram 01 / 000000",
+      "family": "I Ching",
+      "crop": "819-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 12,
+      "outline_segments": 48
+    },
+    {
+      "catalog_id": 820,
+      "name": "Hexagram 02 / 000001",
+      "family": "I Ching",
+      "crop": "820-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 11,
+      "outline_segments": 44
+    },
+    {
+      "catalog_id": 821,
+      "name": "Hexagram 03 / 000010",
+      "family": "I Ching",
+      "crop": "821-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 11,
+      "outline_segments": 44
+    },
+    {
+      "catalog_id": 822,
+      "name": "Hexagram 04 / 000011",
+      "family": "I Ching",
+      "crop": "822-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 823,
+      "name": "Hexagram 05 / 000100",
+      "family": "I Ching",
+      "crop": "823-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 11,
+      "outline_segments": 44
+    },
+    {
+      "catalog_id": 824,
+      "name": "Hexagram 06 / 000101",
+      "family": "I Ching",
+      "crop": "824-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 825,
+      "name": "Hexagram 07 / 000110",
+      "family": "I Ching",
+      "crop": "825-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 826,
+      "name": "Hexagram 08 / 000111",
+      "family": "I Ching",
+      "crop": "826-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 827,
+      "name": "Hexagram 09 / 001000",
+      "family": "I Ching",
+      "crop": "827-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 11,
+      "outline_segments": 44
+    },
+    {
+      "catalog_id": 828,
+      "name": "Hexagram 10 / 001001",
+      "family": "I Ching",
+      "crop": "828-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 829,
+      "name": "Hexagram 11 / 001010",
+      "family": "I Ching",
+      "crop": "829-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 830,
+      "name": "Hexagram 12 / 001011",
+      "family": "I Ching",
+      "crop": "830-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 831,
+      "name": "Hexagram 13 / 001100",
+      "family": "I Ching",
+      "crop": "831-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 832,
+      "name": "Hexagram 14 / 001101",
+      "family": "I Ching",
+      "crop": "832-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 833,
+      "name": "Hexagram 15 / 001110",
+      "family": "I Ching",
+      "crop": "833-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 834,
+      "name": "Hexagram 16 / 001111",
+      "family": "I Ching",
+      "crop": "834-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 835,
+      "name": "Hexagram 17 / 010000",
+      "family": "I Ching",
+      "crop": "835-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 11,
+      "outline_segments": 44
+    },
+    {
+      "catalog_id": 836,
+      "name": "Hexagram 18 / 010001",
+      "family": "I Ching",
+      "crop": "836-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 837,
+      "name": "Hexagram 19 / 010010",
+      "family": "I Ching",
+      "crop": "837-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 838,
+      "name": "Hexagram 20 / 010011",
+      "family": "I Ching",
+      "crop": "838-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 839,
+      "name": "Hexagram 21 / 010100",
+      "family": "I Ching",
+      "crop": "839-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 840,
+      "name": "Hexagram 22 / 010101",
+      "family": "I Ching",
+      "crop": "840-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 841,
+      "name": "Hexagram 23 / 010110",
+      "family": "I Ching",
+      "crop": "841-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 842,
+      "name": "Hexagram 24 / 010111",
+      "family": "I Ching",
+      "crop": "842-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 843,
+      "name": "Hexagram 25 / 011000",
+      "family": "I Ching",
+      "crop": "843-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 844,
+      "name": "Hexagram 26 / 011001",
+      "family": "I Ching",
+      "crop": "844-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 845,
+      "name": "Hexagram 27 / 011010",
+      "family": "I Ching",
+      "crop": "845-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 846,
+      "name": "Hexagram 28 / 011011",
+      "family": "I Ching",
+      "crop": "846-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 847,
+      "name": "Hexagram 29 / 011100",
+      "family": "I Ching",
+      "crop": "847-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 848,
+      "name": "Hexagram 30 / 011101",
+      "family": "I Ching",
+      "crop": "848-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 849,
+      "name": "Hexagram 31 / 011110",
+      "family": "I Ching",
+      "crop": "849-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 850,
+      "name": "Hexagram 32 / 011111",
+      "family": "I Ching",
+      "crop": "850-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 7,
+      "outline_segments": 28
+    },
+    {
+      "catalog_id": 851,
+      "name": "Hexagram 33 / 100000",
+      "family": "I Ching",
+      "crop": "851-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 11,
+      "outline_segments": 44
+    },
+    {
+      "catalog_id": 852,
+      "name": "Hexagram 34 / 100001",
+      "family": "I Ching",
+      "crop": "852-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 853,
+      "name": "Hexagram 35 / 100010",
+      "family": "I Ching",
+      "crop": "853-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 854,
+      "name": "Hexagram 36 / 100011",
+      "family": "I Ching",
+      "crop": "854-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 855,
+      "name": "Hexagram 37 / 100100",
+      "family": "I Ching",
+      "crop": "855-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 856,
+      "name": "Hexagram 38 / 100101",
+      "family": "I Ching",
+      "crop": "856-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 857,
+      "name": "Hexagram 39 / 100110",
+      "family": "I Ching",
+      "crop": "857-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 858,
+      "name": "Hexagram 40 / 100111",
+      "family": "I Ching",
+      "crop": "858-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 859,
+      "name": "Hexagram 41 / 101000",
+      "family": "I Ching",
+      "crop": "859-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 860,
+      "name": "Hexagram 42 / 101001",
+      "family": "I Ching",
+      "crop": "860-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 861,
+      "name": "Hexagram 43 / 101010",
+      "family": "I Ching",
+      "crop": "861-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 862,
+      "name": "Hexagram 44 / 101011",
+      "family": "I Ching",
+      "crop": "862-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 863,
+      "name": "Hexagram 45 / 101100",
+      "family": "I Ching",
+      "crop": "863-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 864,
+      "name": "Hexagram 46 / 101101",
+      "family": "I Ching",
+      "crop": "864-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 865,
+      "name": "Hexagram 47 / 101110",
+      "family": "I Ching",
+      "crop": "865-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 866,
+      "name": "Hexagram 48 / 101111",
+      "family": "I Ching",
+      "crop": "866-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 7,
+      "outline_segments": 28
+    },
+    {
+      "catalog_id": 867,
+      "name": "Hexagram 49 / 110000",
+      "family": "I Ching",
+      "crop": "867-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 10,
+      "outline_segments": 40
+    },
+    {
+      "catalog_id": 868,
+      "name": "Hexagram 50 / 110001",
+      "family": "I Ching",
+      "crop": "868-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 869,
+      "name": "Hexagram 51 / 110010",
+      "family": "I Ching",
+      "crop": "869-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 870,
+      "name": "Hexagram 52 / 110011",
+      "family": "I Ching",
+      "crop": "870-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 871,
+      "name": "Hexagram 53 / 110100",
+      "family": "I Ching",
+      "crop": "871-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 872,
+      "name": "Hexagram 54 / 110101",
+      "family": "I Ching",
+      "crop": "872-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 873,
+      "name": "Hexagram 55 / 110110",
+      "family": "I Ching",
+      "crop": "873-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 874,
+      "name": "Hexagram 56 / 110111",
+      "family": "I Ching",
+      "crop": "874-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 7,
+      "outline_segments": 28
+    },
+    {
+      "catalog_id": 875,
+      "name": "Hexagram 57 / 111000",
+      "family": "I Ching",
+      "crop": "875-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 9,
+      "outline_segments": 36
+    },
+    {
+      "catalog_id": 876,
+      "name": "Hexagram 58 / 111001",
+      "family": "I Ching",
+      "crop": "876-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 877,
+      "name": "Hexagram 59 / 111010",
+      "family": "I Ching",
+      "crop": "877-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 878,
+      "name": "Hexagram 60 / 111011",
+      "family": "I Ching",
+      "crop": "878-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 7,
+      "outline_segments": 28
+    },
+    {
+      "catalog_id": 879,
+      "name": "Hexagram 61 / 111100",
+      "family": "I Ching",
+      "crop": "879-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 8,
+      "outline_segments": 32
+    },
+    {
+      "catalog_id": 880,
+      "name": "Hexagram 62 / 111101",
+      "family": "I Ching",
+      "crop": "880-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 7,
+      "outline_segments": 28
+    },
+    {
+      "catalog_id": 881,
+      "name": "Hexagram 63 / 111110",
+      "family": "I Ching",
+      "crop": "881-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 7,
+      "outline_segments": 28
+    },
+    {
+      "catalog_id": 882,
+      "name": "Hexagram 64 / 111111",
+      "family": "I Ching",
+      "crop": "882-i.png",
+      "source_box": null,
+      "source_sha256": null,
+      "ink_segments": 6,
+      "outline_segments": 24
+    },
+    {
+      "catalog_id": 883,
+      "name": "Cho Ku Rei",
+      "family": "Reiki reference",
+      "crop": "883-reiki.png",
+      "source_box": [
+        148,
+        89,
+        211,
+        143
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 373,
+      "outline_segments": 492
+    },
+    {
+      "catalog_id": 884,
+      "name": "Sei He Ki",
+      "family": "Reiki reference",
+      "crop": "884-reiki.png",
+      "source_box": [
+        222,
+        89,
+        280,
+        143
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 278,
+      "outline_segments": 358
+    },
+    {
+      "catalog_id": 885,
+      "name": "Hon Sha Ze Sho Nen",
+      "family": "Reiki reference",
+      "crop": "885-reiki.png",
+      "source_box": [
+        294,
+        89,
+        349,
+        143
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 266,
+      "outline_segments": 384
+    },
+    {
+      "catalog_id": 886,
+      "name": "Dai Ko Myo",
+      "family": "Reiki reference",
+      "crop": "886-reiki.png",
+      "source_box": [
+        365,
+        89,
+        424,
+        143
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 233,
+      "outline_segments": 332
+    },
+    {
+      "catalog_id": 887,
+      "name": "Tibetan Dai Ko Mo 1",
+      "family": "Reiki reference",
+      "crop": "887-reiki.png",
+      "source_box": [
+        148,
+        171,
+        211,
+        222
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 239,
+      "outline_segments": 316
+    },
+    {
+      "catalog_id": 888,
+      "name": "Dumo",
+      "family": "Reiki reference",
+      "crop": "888-reiki.png",
+      "source_box": [
+        222,
+        171,
+        280,
+        222
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 269,
+      "outline_segments": 356
+    },
+    {
+      "catalog_id": 889,
+      "name": "Raku",
+      "family": "Reiki reference",
+      "crop": "889-reiki.png",
+      "source_box": [
+        294,
+        171,
+        349,
+        222
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 146,
+      "outline_segments": 176
+    },
+    {
+      "catalog_id": 890,
+      "name": "Tibetan Dai Ko Mo 2",
+      "family": "Reiki reference",
+      "crop": "890-reiki.png",
+      "source_box": [
+        365,
+        171,
+        424,
+        222
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 224,
+      "outline_segments": 306
+    },
+    {
+      "catalog_id": 891,
+      "name": "Om",
+      "family": "Reiki reference",
+      "crop": "891-reiki.png",
+      "source_box": [
+        148,
+        246,
+        211,
+        299
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 238,
+      "outline_segments": 326
+    },
+    {
+      "catalog_id": 892,
+      "name": "Vasudha",
+      "family": "Reiki reference",
+      "crop": "892-reiki.png",
+      "source_box": [
+        222,
+        246,
+        280,
+        299
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 237,
+      "outline_segments": 326
+    },
+    {
+      "catalog_id": 893,
+      "name": "Narayani",
+      "family": "Reiki reference",
+      "crop": "893-reiki.png",
+      "source_box": [
+        294,
+        246,
+        349,
+        299
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 258,
+      "outline_segments": 358
+    },
+    {
+      "catalog_id": 894,
+      "name": "Motor Zanon",
+      "family": "Reiki reference",
+      "crop": "894-reiki.png",
+      "source_box": [
+        365,
+        246,
+        424,
+        299
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 232,
+      "outline_segments": 302
+    },
+    {
+      "catalog_id": 895,
+      "name": "Dai Kiro",
+      "family": "Reiki reference",
+      "crop": "895-reiki.png",
+      "source_box": [
+        148,
+        319,
+        211,
+        369
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 208,
+      "outline_segments": 258
+    },
+    {
+      "catalog_id": 896,
+      "name": "Lavender flame",
+      "family": "Reiki reference",
+      "crop": "896-reiki.png",
+      "source_box": [
+        222,
+        319,
+        280,
+        369
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 217,
+      "outline_segments": 260
+    },
+    {
+      "catalog_id": 897,
+      "name": "Crystalline cross",
+      "family": "Reiki reference",
+      "crop": "897-reiki.png",
+      "source_box": [
+        294,
+        319,
+        349,
+        369
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 129,
+      "outline_segments": 168
+    },
+    {
+      "catalog_id": 898,
+      "name": "Infinity",
+      "family": "Reiki reference",
+      "crop": "898-reiki.png",
+      "source_box": [
+        365,
+        319,
+        424,
+        369
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 190,
+      "outline_segments": 278
+    },
+    {
+      "catalog_id": 899,
+      "name": "Antahkarana",
+      "family": "Reiki reference",
+      "crop": "899-reiki.png",
+      "source_box": [
+        148,
+        393,
+        211,
+        436
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 330,
+      "outline_segments": 428
+    },
+    {
+      "catalog_id": 900,
+      "name": "Halu 1",
+      "family": "Reiki reference",
+      "crop": "900-reiki.png",
+      "source_box": [
+        222,
+        393,
+        280,
+        436
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 197,
+      "outline_segments": 290
+    },
+    {
+      "catalog_id": 901,
+      "name": "Halu 2",
+      "family": "Reiki reference",
+      "crop": "901-reiki.png",
+      "source_box": [
+        294,
+        393,
+        349,
+        436
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 208,
+      "outline_segments": 300
+    },
+    {
+      "catalog_id": 902,
+      "name": "Raram",
+      "family": "Reiki reference",
+      "crop": "902-reiki.png",
+      "source_box": [
+        365,
+        393,
+        424,
+        436
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 223,
+      "outline_segments": 266
+    },
+    {
+      "catalog_id": 903,
+      "name": "Iava 1",
+      "family": "Reiki reference",
+      "crop": "903-reiki.png",
+      "source_box": [
+        148,
+        457,
+        211,
+        503
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 189,
+      "outline_segments": 266
+    },
+    {
+      "catalog_id": 904,
+      "name": "Iava 2",
+      "family": "Reiki reference",
+      "crop": "904-reiki.png",
+      "source_box": [
+        222,
+        457,
+        280,
+        503
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 157,
+      "outline_segments": 218
+    },
+    {
+      "catalog_id": 905,
+      "name": "Shanti 1",
+      "family": "Reiki reference",
+      "crop": "905-reiki.png",
+      "source_box": [
+        294,
+        457,
+        349,
+        503
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 226,
+      "outline_segments": 284
+    },
+    {
+      "catalog_id": 906,
+      "name": "Shanti 2",
+      "family": "Reiki reference",
+      "crop": "906-reiki.png",
+      "source_box": [
+        365,
+        457,
+        424,
+        503
+      ],
+      "source_sha256": "9e834652fc2bd34b2b3b360c463cd96413b0ecc1809b2984f4c7fbf6c5e8226c",
+      "ink_segments": 296,
+      "outline_segments": 398
+    },
+    {
+      "catalog_id": 907,
+      "name": "Cuneiform 01-01",
+      "family": "Cuneiform reference",
+      "crop": "907-cuneiform.png",
+      "source_box": [
+        55,
+        51,
+        125,
+        117
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 325,
+      "outline_segments": 470
+    },
+    {
+      "catalog_id": 908,
+      "name": "Cuneiform 01-02",
+      "family": "Cuneiform reference",
+      "crop": "908-cuneiform.png",
+      "source_box": [
+        147,
+        51,
+        219,
+        117
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 197,
+      "outline_segments": 338
+    },
+    {
+      "catalog_id": 909,
+      "name": "Cuneiform 01-03",
+      "family": "Cuneiform reference",
+      "crop": "909-cuneiform.png",
+      "source_box": [
+        236,
+        51,
+        318,
+        117
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 260,
+      "outline_segments": 426
+    },
+    {
+      "catalog_id": 910,
+      "name": "Cuneiform 01-04",
+      "family": "Cuneiform reference",
+      "crop": "910-cuneiform.png",
+      "source_box": [
+        341,
+        51,
+        415,
+        117
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 207,
+      "outline_segments": 304
+    },
+    {
+      "catalog_id": 911,
+      "name": "Cuneiform 01-05",
+      "family": "Cuneiform reference",
+      "crop": "911-cuneiform.png",
+      "source_box": [
+        423,
+        51,
+        516,
+        117
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 307,
+      "outline_segments": 530
+    },
+    {
+      "catalog_id": 912,
+      "name": "Cuneiform 02-01",
+      "family": "Cuneiform reference",
+      "crop": "912-cuneiform.png",
+      "source_box": [
+        55,
+        195,
+        125,
+        262
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 315,
+      "outline_segments": 458
+    },
+    {
+      "catalog_id": 913,
+      "name": "Cuneiform 02-02",
+      "family": "Cuneiform reference",
+      "crop": "913-cuneiform.png",
+      "source_box": [
+        147,
+        195,
+        219,
+        262
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 195,
+      "outline_segments": 334
+    },
+    {
+      "catalog_id": 914,
+      "name": "Cuneiform 02-03",
+      "family": "Cuneiform reference",
+      "crop": "914-cuneiform.png",
+      "source_box": [
+        236,
+        195,
+        318,
+        262
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 367,
+      "outline_segments": 570
+    },
+    {
+      "catalog_id": 915,
+      "name": "Cuneiform 02-04",
+      "family": "Cuneiform reference",
+      "crop": "915-cuneiform.png",
+      "source_box": [
+        341,
+        195,
+        415,
+        262
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 256,
+      "outline_segments": 376
+    },
+    {
+      "catalog_id": 916,
+      "name": "Cuneiform 02-05",
+      "family": "Cuneiform reference",
+      "crop": "916-cuneiform.png",
+      "source_box": [
+        423,
+        195,
+        516,
+        262
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 292,
+      "outline_segments": 530
+    },
+    {
+      "catalog_id": 917,
+      "name": "Cuneiform 03-01",
+      "family": "Cuneiform reference",
+      "crop": "917-cuneiform.png",
+      "source_box": [
+        55,
+        340,
+        125,
+        400
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 173,
+      "outline_segments": 340
+    },
+    {
+      "catalog_id": 918,
+      "name": "Cuneiform 03-02",
+      "family": "Cuneiform reference",
+      "crop": "918-cuneiform.png",
+      "source_box": [
+        147,
+        340,
+        219,
+        400
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 171,
+      "outline_segments": 300
+    },
+    {
+      "catalog_id": 919,
+      "name": "Cuneiform 03-03",
+      "family": "Cuneiform reference",
+      "crop": "919-cuneiform.png",
+      "source_box": [
+        236,
+        340,
+        318,
+        400
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 268,
+      "outline_segments": 388
+    },
+    {
+      "catalog_id": 920,
+      "name": "Cuneiform 03-04",
+      "family": "Cuneiform reference",
+      "crop": "920-cuneiform.png",
+      "source_box": [
+        341,
+        340,
+        415,
+        400
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 196,
+      "outline_segments": 324
+    },
+    {
+      "catalog_id": 921,
+      "name": "Cuneiform 03-05",
+      "family": "Cuneiform reference",
+      "crop": "921-cuneiform.png",
+      "source_box": [
+        423,
+        340,
+        516,
+        400
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 288,
+      "outline_segments": 492
+    },
+    {
+      "catalog_id": 922,
+      "name": "Cuneiform 04-01",
+      "family": "Cuneiform reference",
+      "crop": "922-cuneiform.png",
+      "source_box": [
+        55,
+        482,
+        125,
+        550
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 254,
+      "outline_segments": 488
+    },
+    {
+      "catalog_id": 923,
+      "name": "Cuneiform 04-02",
+      "family": "Cuneiform reference",
+      "crop": "923-cuneiform.png",
+      "source_box": [
+        147,
+        482,
+        219,
+        550
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 231,
+      "outline_segments": 408
+    },
+    {
+      "catalog_id": 924,
+      "name": "Cuneiform 04-03",
+      "family": "Cuneiform reference",
+      "crop": "924-cuneiform.png",
+      "source_box": [
+        236,
+        482,
+        318,
+        550
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 251,
+      "outline_segments": 468
+    },
+    {
+      "catalog_id": 925,
+      "name": "Cuneiform 04-04",
+      "family": "Cuneiform reference",
+      "crop": "925-cuneiform.png",
+      "source_box": [
+        341,
+        482,
+        415,
+        550
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 189,
+      "outline_segments": 340
+    },
+    {
+      "catalog_id": 926,
+      "name": "Cuneiform 04-05",
+      "family": "Cuneiform reference",
+      "crop": "926-cuneiform.png",
+      "source_box": [
+        423,
+        482,
+        516,
+        550
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 297,
+      "outline_segments": 458
+    },
+    {
+      "catalog_id": 927,
+      "name": "Cuneiform 05-01",
+      "family": "Cuneiform reference",
+      "crop": "927-cuneiform.png",
+      "source_box": [
+        55,
+        618,
+        125,
+        695
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 310,
+      "outline_segments": 474
+    },
+    {
+      "catalog_id": 928,
+      "name": "Cuneiform 05-02",
+      "family": "Cuneiform reference",
+      "crop": "928-cuneiform.png",
+      "source_box": [
+        147,
+        618,
+        219,
+        695
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 192,
+      "outline_segments": 330
+    },
+    {
+      "catalog_id": 929,
+      "name": "Cuneiform 05-03",
+      "family": "Cuneiform reference",
+      "crop": "929-cuneiform.png",
+      "source_box": [
+        236,
+        618,
+        318,
+        695
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 247,
+      "outline_segments": 454
+    },
+    {
+      "catalog_id": 930,
+      "name": "Cuneiform 05-04",
+      "family": "Cuneiform reference",
+      "crop": "930-cuneiform.png",
+      "source_box": [
+        341,
+        618,
+        415,
+        695
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 244,
+      "outline_segments": 384
+    },
+    {
+      "catalog_id": 931,
+      "name": "Cuneiform 05-05",
+      "family": "Cuneiform reference",
+      "crop": "931-cuneiform.png",
+      "source_box": [
+        423,
+        618,
+        516,
+        695
+      ],
+      "source_sha256": "a8c528286fe8249e23860a0c22fd7185c7be1f532e661c5bb392efce7b4a58fe",
+      "ink_segments": 271,
+      "outline_segments": 372
+    }
+  ]
+}

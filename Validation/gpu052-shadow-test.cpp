@@ -1,0 +1,3 @@
+#include "project/Source/GpuPass.h"
+#include <cstdio>
+int main(){gpudevice::Device d;if(!d.initialise())return 1;gpudevice::Lines lines(d);if(!lines.create())return 2;gpudevice::Device::Target t;d.target(t,17,13,true);std::vector<gpudevice::Lines::Stroke>strokes{{2,6.5,15,6.5,2,-1,-.5,-.25,1}};lines.draw(t,strokes,true);float pixel[4]{};d.glReadPixels(8,6,1,1,GL_RGBA,GL_FLOAT,pixel);if(pixel[0]>-.9f)return 3;d.clear(t);d.glClearColor(1,1,1,1);d.glClear(GL_COLOR_BUFFER_BIT);strokes[0].r=strokes[0].g=strokes[0].b=0;lines.draw(t,strokes,false,false);d.glReadPixels(8,6,1,1,GL_RGBA,GL_FLOAT,pixel);if(pixel[0]>.001f)return 4;std::printf("PASS negative HDR radiance and ordered dark engraving strokes; GL error %x\n",d.glGetError());d.destroy(t);}

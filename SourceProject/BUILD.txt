@@ -1,0 +1,41 @@
+REBUILDING ON WINDOWS
+
+Use a 64-bit MinGW-w64 POSIX C++ compiler, CMake >= 3.22, GNU Make, and Windows tar.
+For example, a suitably configured MSYS2 MINGW64 developer shell can provide them.
+This hand-configured build is for MinGW, not Visual Studio/MSVC.
+
+From this Source directory:
+  mkdir deps
+  tar -xf vendor/JUCE-7.0.12.tar.gz -C deps
+  tar -xf vendor/SDL2-devel-2.32.10-mingw.tar.gz -C deps
+  cmake -S . -B build -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release -DJUCE_ROOT="%CD%/deps/JUCE-7.0.12" -DSDL_ROOT="%CD%/deps/SDL2-2.32.10/x86_64-w64-mingw32"
+  cmake --build build --parallel 3
+
+The paths using %CD% above are for cmd.exe. In a Bash/MSYS2 shell substitute $PWD.
+Outputs: build/Phosphor.exe, build/Phosphor.vst3, build/ProcessorTest.exe.
+Place the VST3 binary in a folder bundle:
+  Phosphor.vst3/Contents/x86_64-win/Phosphor.vst3
+
+SDL and the C++ runtime are statically linked; only Windows system DLLs are imported.
+No compiler runtime redistributable or separate SDL DLL is needed.
+
+Native renderer test (any system with a C++17 compiler):
+  g++ -std=c++17 -O2 tests/render_test.cpp -o render_test
+  ./render_test
+This writes four PPM previews, checks finite buffers/color bounds, tests dense/extreme
+settings and reset, and reports frame time. Assertions must remain enabled.
+
+Windows processor/UI/controller test:
+  build\ProcessorTest.exe
+This checks unchanged audio, band analysis, state recall with an image, MIDI CC,
+empty blocks, malformed state, GUI creation/resize/destruction and SDL virtual
+controller stick/button/disconnect behavior. It writes Phosphor-interface.png
+in the current working directory. Physical hardware and the FL wrapper must still
+be checked separately.
+
+The first release was cross-compiled with MinGW-w64 GCC 13 POSIX and JUCE 7.0.12.
+The bundled dependency archives are unchanged upstream releases.
+
+
+Release 0.31.0: see README-RELEASE.txt.
+Native smoke flags: --depth021 --studio022 --ink023 --rings024 --rings025 --video026 --image027 --rings028 --export029 --video-layer029 --trace030 --cues031.

@@ -1,0 +1,3 @@
+#include "../../Source/GpuFrame.h"
+#include <cstdio>
+int main(){gpudevice::Frame f;if(!f.initialise(true)||!f.begin(270,480))return 1;gpudevice::Settings s;s.glow=.6f;s.trails=.4f;s.rgb=.05f;s.warp=.05f;std::vector<gpudevice::Lines::Stroke>lines{{20,20,240,440,1.1f,1,.2f,.5f,1},{20,440,240,20,.3f,.1f,.7f,.8f,1}};auto*t=f.layer(0,270,480,270,480,lines,lines,s,1.f/30,1);if(!t||!f.add(*t,.7f,2))return 2;auto rgb=f.read(true);auto rgba=f.read(true,true);if(!f.valid()||rgba.size()!=270*480*4)return 3;for(size_t i=0;i<270*480;++i){for(int c=0;c<3;++c)if(rgb[i*3+c]!=rgba[i*4+c])return 4;if(rgba[i*4+3]!=255)return 5;}puts("PASS: native four-byte BGRA readback is pixel-identical to previous three-byte BGR readback, including opaque alpha. Software GL correctness only.");}

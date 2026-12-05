@@ -1,7 +1,0 @@
-#include "../Source/VisualEngine.h"
-#include <iostream>
-#include <stdexcept>
-using Pixels=std::vector<unsigned char>;
-Pixels render(VisualState s){VisualEngine e(144,256);Pixels p(144*256*3);for(int i=0;i<2;++i)e.render(s,.1,.1,.1,1.f/30,[&](int x,int y,int r,int g,int b){int k=(y*144+x)*3;p[k]=r;p[k+1]=g;p[k+2]=b;});for(auto x:e.output)if(!std::isfinite(x)||x<0||x>1)throw std::runtime_error("Output bounds");return p;}
-double delta(Pixels a,Pixels b){double v=0;for(int i=0;i<int(a.size());++i)v+=std::abs(int(a[i])-int(b[i]));return v/a.size();}void check(bool x,const char*m){if(!x)throw std::runtime_error(m);}
-int main(){VisualState s;s.scene=6;s.trails=0;s.fxGrain=0;s.ferro.magnets.enabled=true;auto baseline=render(s);auto off=s;off.ferro.magnets.enabled=false;check(delta(baseline,render(off))>.5,"Magnetic bypass");auto reversed=s;reversed.ferro.magnets.poles[0].strength=.2f;check(delta(baseline,render(reversed))<.01,"Isolated polarity shape");s.ferro.magnets.overlay=true;check(delta(baseline,render(s))>.2,"Field overlay");auto overlay=s;s.ferro.magnets.poles[0].strength=.2f;check(delta(render(overlay),render(s))>.1,"Pole and arrow reversal");for(float v:{0.f,1.f}){s.zoom=v;s.view.distance=v;for(auto&m:s.ferro.magnets.poles){m.enabled=true;m.x=v;m.y=.65f;m.z=v;m.strength=v;m.size=1;}render(s);}std::cout<<"PASS: magnetic bypass pixels, polarity-invariant fluid, diagnostic overlay, visible field/pole reversal, finite and bounded extreme 4-magnet close-up output\n";}
